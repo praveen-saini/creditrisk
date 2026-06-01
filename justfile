@@ -1,4 +1,4 @@
-# Justfile for credit_risk
+# Justfile for creditrisk
 
 # Show available commands
 list:

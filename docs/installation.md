@@ -5,34 +5,34 @@
 To install credit risk prediction platform, run this command in your terminal:
 
 ```sh
-uv add credit_risk
+uv add creditrisk
 ```
 
 Or if you prefer to use `pip`:
 
 ```sh
-pip install credit_risk
+pip install creditrisk
 ```
 
 ## From source
 
-The source files for credit risk prediction platform can be downloaded from the [Github repo](https://github.com/praveen-saini/credit_risk).
+The source files for credit risk prediction platform can be downloaded from the [Github repo](https://github.com/praveen-saini/creditrisk).
 
 You can either clone the public repository:
 
 ```sh
-git clone https://github.com/praveen-saini/credit_risk
+git clone https://github.com/praveen-saini/creditrisk
 ```
 
-Or download the [tarball](https://github.com/praveen-saini/credit_risk/tarball/main):
+Or download the [tarball](https://github.com/praveen-saini/creditrisk/tarball/main):
 
 ```sh
-curl -OJL https://github.com/praveen-saini/credit_risk/tarball/main
+curl -OJL https://github.com/praveen-saini/creditrisk/tarball/main
 ```
 
 Once you have a copy of the source, you can install it with:
 
 ```sh
-cd credit_risk
+cd creditrisk
 uv sync
 ```

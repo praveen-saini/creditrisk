@@ -1,3 +1,3 @@
 # API Reference
 
-::: credit_risk
+::: creditrisk

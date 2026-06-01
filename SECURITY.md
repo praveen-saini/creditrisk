@@ -2,7 +2,7 @@
 
 ## Reporting a Vulnerability
 
-If you find a security vulnerability in credit risk prediction platform, please report it through [GitHub's private vulnerability reporting](https://github.com/praveen-saini/credit_risk/security/advisories/new). This keeps the details private while we work on a fix.
+If you find a security vulnerability in credit risk prediction platform, please report it through [GitHub's private vulnerability reporting](https://github.com/praveen-saini/creditrisk/security/advisories/new). This keeps the details private while we work on a fix.
 
 Please include:
 
