@@ -1,11 +1,9 @@
 # credit risk prediction platform
 
-![PyPI version](https://img.shields.io/pypi/v/credit_risk.svg)
-
 Data driven platform for credit risk analysis and prediction
 
-* [GitHub](https://github.com/praveen-saini/credit_risk/) | [PyPI](https://pypi.org/project/credit_risk/) | [Documentation](https://praveen-saini.github.io/credit_risk/)
-* Created by [Lakshay Saini](https://audrey.feldroy.com/) | GitHub [@iamLaZe](https://github.com/iamLaZe) | PyPI [@iamLaZe](https://pypi.org/user/iamLaZe/)
+* [GitHub](https://github.com/praveen-saini/creditrisk/) |  [Documentation](https://praveen-saini.github.io/creditrisk/)
+
 * MIT License
 
 ## Features
@@ -16,7 +14,7 @@ Data driven platform for credit risk analysis and prediction
 
 Documentation is built with [Zensical](https://zensical.org/) and deployed to GitHub Pages.
 
-* **Live site:** https://praveen-saini.github.io/credit_risk/
+* **Live site:** https://praveen-saini.github.io/creditrisk/
 * **Preview locally:** `just docs-serve` (serves at http://localhost:8000)
 * **Build:** `just docs-build`
 
@@ -30,14 +28,14 @@ To set up for local development:
 
 ```bash
 # Clone your fork
-git clone git@github.com:your_username/credit_risk.git
-cd credit_risk
+git clone git@github.com:your_username/creditrisk.git
+cd creditrisk
 
 # Install in editable mode with live updates
 uv tool install --editable .
 ```
 
-This installs the CLI globally but with live updates - any changes you make to the source code are immediately available when you run `credit_risk`.
+This installs the CLI globally but with live updates - any changes you make to the source code are immediately available when you run `creditrisk`.
 
 Run tests:
 
@@ -53,6 +51,5 @@ just qa
 
 ## Author
 
-credit risk prediction platform was created in 2026 by Lakshay Saini.
+credit risk prediction platform was created in 2026 .
 
-Built with [Cookiecutter](https://github.com/cookiecutter/cookiecutter) and the [audreyfeldroy/cookiecutter-pypackage](https://github.com/audreyfeldroy/cookiecutter-pypackage) project template.

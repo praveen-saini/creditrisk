@@ -8,7 +8,7 @@ You can contribute in many ways:
 
 ### Report Bugs
 
-Report bugs at https://github.com/praveen-saini/credit_risk/issues.
+Report bugs at https://github.com/praveen-saini/creditrisk/issues.
 
 If you are reporting a bug, please include:
 
@@ -38,7 +38,7 @@ This starts a local server at http://localhost:8000 with live reload. Edit files
 
 ### Submit Feedback
 
-The best way to send feedback is to file an issue at https://github.com/praveen-saini/credit_risk/issues.
+The best way to send feedback is to file an issue at https://github.com/praveen-saini/creditrisk/issues.
 
 If you are proposing a feature:
 
@@ -48,19 +48,19 @@ If you are proposing a feature:
 
 ## Get Started!
 
-Ready to contribute? Here's how to set up credit_risk for local development.
+Ready to contribute? Here's how to set up creditrisk for local development.
 
-1. Fork the credit_risk repo on GitHub.
+1. Fork the creditrisk repo on GitHub.
 2. Clone your fork locally:
 
    ```sh
-   git clone git@github.com:your_name_here/credit_risk.git
+   git clone git@github.com:your_name_here/creditrisk.git
    ```
 
 3. Install your local copy with uv:
 
    ```sh
-   cd credit_risk/
+   cd creditrisk/
    uv sync
    ```
 
