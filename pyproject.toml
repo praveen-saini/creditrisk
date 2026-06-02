@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "credit_risk"
+name = "creditrisk"
 version = "0.0.1"
 description = "Data driven platform for credit risk analysis and prediction"
 readme = "README.md"
@@ -24,6 +24,9 @@ dependencies = [
   "rich",
 ]
 requires-python = ">= 3.12"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/creditrisk"]
 
 [dependency-groups]
 dev = [
@@ -47,13 +50,13 @@ docs = [
 ]
 
 [project.urls]
-bugs = "https://github.com/praveen-saini/credit_risk/issues"
-changelog = "https://github.com/praveen-saini/credit_risk/releases"
-documentation = "https://praveen-saini.github.io/credit_risk/"
-homepage = "https://github.com/praveen-saini/credit_risk"
+bugs = "https://github.com/praveen-saini/creditrisk/issues"
+changelog = "https://github.com/praveen-saini/creditrisk/releases"
+documentation = "https://praveen-saini.github.io/creditrisk/"
+homepage = "https://github.com/praveen-saini/creditrisk"
 
 [project.scripts]
-credit_risk = "credit_risk.cli:app"
+creditrisk = "creditrisk.cli:app"
 
 [tool.ty]
 # All rules are enabled as "error" by default; no need to specify unless overriding.
