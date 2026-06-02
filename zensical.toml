@@ -1,0 +1,8 @@
+site_name = "Credit Risk"
+site_description = "A credit risk analysis project"
+site_url = "https://praveen-saini.github.io/creditrisk/"
+docs_dir = "docs"
+site_dir = "site"
+
+[theme]
+name = "material"
