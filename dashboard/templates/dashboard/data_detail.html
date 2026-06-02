@@ -1,0 +1,17 @@
+{% extends "dashboard/base.html" %}
+
+{% block content %}
+
+<div style="max-width:900px;">
+
+    {{ content|safe }}
+
+    <hr style="margin-top:50px;">
+
+    <a href="/data/">
+        Explore Other Datasets
+    </a>
+
+</div>
+
+{% endblock %}
