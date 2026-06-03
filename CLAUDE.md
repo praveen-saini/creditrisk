@@ -14,11 +14,34 @@
 - **Framework**: Python 3.12+
 - **CLI**: Typer with Rich formatting
 - **Testing**: pytest with coverage
-- **Linting**: ruff
-- **Type Checking**: pyright
+- **Linting**: ruff + black formatter
+- **Type Checking**: ty
+- **Pre-commit**: Automated code formatting on commits
 - **Documentation**: Zensical + mkdocstrings
-- **Build**: hatchling
+- **Build**: hatchling with dynamic dependencies from requirements.txt
 - **CI/CD**: GitHub Actions
+
+## Current Dependencies
+
+### Production (in requirements.txt)
+- `numpy>=2.1.0` - Numerical computing
+- `pandas>=2.2.3` - Data manipulation
+- `scikit-learn>=1.6.0` - Machine learning models
+- `matplotlib>=3.10.0` - Plotting & visualization
+- `seaborn>=0.13.2` - Statistical data visualization
+- `plotly>=5.24.0` - Interactive visualizations
+- `typer` - CLI framework
+- `rich` - Rich terminal formatting
+
+### Development Dependencies
+- `ruff` - Fast Python linter
+- `black` - Code formatter
+- `pre-commit` - Git hooks for automated checks
+- `coverage` - Test coverage
+- `pytest` - Testing framework
+- `ty` - Type checker
+- `zensical` - Documentation builder
+- `mkdocstrings-python` - Auto-generate API docs
 
 ---
 
@@ -105,69 +128,110 @@ examples/
 ├── batch_processing.py    # Batch risk assessment
 ├── custom_model.py        # Custom model integration
 └── data/
-    ├── sample_customers.csv
-    └── sample_portfolio.csv
-```
-
-### 6. Root-Level Improvements
-```
-/
-├── .env.example           # Environment template
-├── docker/               # Docker configuration
-│   ├── Dockerfile
-│   └── docker-compose.yml
-├── scripts/
-│   ├── release.py
-│   ├── setup-dev.sh      # Dev environment setup
-│   └── benchmark.py      # Performance testing
-└── notebooks/            # Jupyter notebooks for analysis
-    └── exploratory.ipynb
-```
-
----
-
-## Quick Start for Development
-
-### Setup Development Environment
+    Initial Setup
 ```bash
 # Clone repository
 git clone git@github.com:praveen-saini/creditrisk.git
 cd creditrisk
 
-# Install with dev dependencies (recommended)
-uv sync --group dev --group docs
+# One-time setup: Install deps + pre-commit hooks (REQUIRED)
+just setup
 
-# Run tests
-uv run pytest
+# This automatically:
+# - Installs dev dependencies
+# - Installs pre-commit hooks
+# - Enables automatic code formatting on commits
+```
 
-# Run quality checks
+### Daily Development
+```bash
+# Code as usual
+# Pre-commit hooks automatically run on git commit
+
+# Manually run quality checks anytime
 just qa
 
-# Build documentation locally
+# Build and preview documentation
 just docs-serve
+
+# Run specific tests
+just test tests/test_file.py
+
+# See all available commands
+just list
 ```
+
+### Pre-commit Hooks
+Once `just setup` is run, these hooks automatically run on every `git commit`:
+- ✅ **Black** - Auto-formats Python code
+- ✅ **Ruff** - Auto-fixes linting issues
+- ✅ **File checks** - Trailing whitespace, file endings, YAML validation
+
+If hooks make changes, simply run `git commit` again to proceed.
 
 ### Available Commands
 ```bash
-# Setup development environment
-just setup
+# Setup & Installation
+just setup              # One-time setup with pre-commit
 
-# Run code quality checks
-just qa
+# Development
+just qa                 # Format, lint, type-check, test (all checks)
+just test              # Run tests
+just testall           # Test on Python 3.12, 3.13, 3.14
+just coverage          # Generate coverage report
+just type-check        # Type checking
+just pdb               # Run tests with debugger on failure
 
-# View all available commands
-just list
-
-# Other common commands
-just fmt           # Format code (via black/ruff)
-just lint          # Lint code (via ruff)
-just test          # Run tests
-just testall       # Test on Python 3.12, 3.13, 3.14
-just type-check    # Type checking
-just coverage      # Generate coverage report
+# Code Formatting
+just fmt               # Format code (black + ruff)
+just lint              # Lint and auto-fix
 
 # Documentation
-just docs-build    # Build docs
+just docs-serve        # Serve locally at http://localhost:8000
+just docs-build        # Build docs (strict mode)
+
+# Project Management
+just build             # Build package
+just release           # Create GitHub release
+just publish           # Publish to PyPI
+just clean             # Remove all build/test artifacts
+
+# Help
+just list              # Show all commands
+Formatting & Quality
+- **Automatic**: Pre-commit hooks format code on every `git commit`
+- **Manual**: Run `just qa` anytime for full quality checks
+- **Formatter**: Black with 120 character line length
+- **Linter**: Ruff for Python linting with auto-fixes
+- **Type Checker**: ty for type safety
+
+### Code Organization
+- **Models**: Place predictive models in `creditrisk.models`
+- **Data**: Handle data operations through `creditrisk.data` module
+- **Business Logic**: Core risk calculations in `creditrisk.core`
+- **Schemas**: Use Pydantic for request/response validation
+- **CLI**: Command-line interface in `creditrisk.cli`
+- **Utils**: Shared utilities in `creditrisk.utils`
+
+### Testing Strategy
+- **Unit Tests**: Test individual functions and classes
+- **Integration Tests**: Test module interactions
+- **Fixtures**: Use `conftest.py` for shared test data
+- **Target**: Aim for >80% code coverage
+- **Coverage Report**: Run `just coverage` to generate HTML report
+
+### Type Hints
+- All functions should have type hints
+- Use `from __future__ import annotations` for forward references
+- Enable strict type checking
+- Check types with `just type-check`
+
+### Documentation
+- Docstrings follow Google/NumPy style
+- API docs auto-generated from docstrings via mkdocstrings
+- Examples in code comments for complex logic
+- Update docs with each feature addition
+- Preview with `just docs-serve`
 just docs-serve    # Serve locally at :8000
 ```
 
@@ -268,24 +332,66 @@ uv run pytest --cov=creditrisk tests/
 - **Classes**: `PascalCase`
 - **Functions/Methods**: `snake_case`
 - **Constants**: `UPPER_SNAKE_CASE`
-- **Private functions**: `_leading_underscore`
+- Pre-commit not installing**
+```bash
+# Reinstall pre-commit
+uv pip install pre-commit
+pre-commit install
+```
 
----
+**ImpSetup First**: Run `just setup` to configure pre-commit and dev environment
+2. **Context**: Refer to this file for project structure and best practices
+3. **Code Patterns**: Follow existing code patterns in `cli.py`, `utils.py`, and notebooks
+4. **Type Hints**: Always include complete type hints in generated code
+5. **Testing**: Include test cases for all new features
+6. **Docstrings**: Add comprehensive docstrings to all public functions
+7. **Quality**: Ensure code passes `just qa` before committing
+8. **Pre-commit**: Don't worry about formatting - pre-commit handles it on commit
 
-## GitHub Workflow
+### Example Request to Claude
+```
+"Add a new [feature] to creditrisk that [description].
 
-The project uses GitHub Actions for:
-- **CI**: Test on Python 3.12+
-- **Code Quality**: Linting and type checking
-- **CodeQL**: Security scanning
-- **Docs**: Auto-deploy to GitHub Pages
-- **Dependabot**: Dependency updates
+Requirements:
+- Add to creditrisk.models module (or appropriate module)
+- Include type hints for all parameters and return values
+- Add docstring with Google-style format
+- Include pytest tests in tests/
+- Ensure it passes: just qa
+- Update docs/api.md if adding public APIs"
+```
 
----
+### What AI Should Know
+- **Dependencies**: Python 3.12+, managed via `uv` and `pyproject.toml`
+- **Formatting**: Black + Ruff, configured with 120 char line length
+- **Testing**: pytest with coverage target of >80%
+- **Type Checking**: ty (not mypy or pyright)
+- **Notebooks**: Educational examples in `src/creditrisk/train/example_notebooks/`
+- **CI/CD**: GitHub Actions runs tests on Python 3.12/3.13/3.14
+- **No malicious code**: Codebase has been verified for securityun full type check
+uv run ty check . --output-format=concise
+```
 
-## Notes for AI Assistance
+**Documentation not building**
+```bash
+# Rebuild docs
+just docs-build
+# Or serve with live reload
+just docs-serve
+```
 
-When asking Claude/AI for help on this project:
+**Git commit blocked by pre-commit**
+```bash
+# Pre-commit made changes - review and retry
+git diff
+git add .
+git commit -m "your message"
+```
+
+**Black and ruff conflicts**
+```bash
+# Run together - they're configured to work together
+just qa
 
 1. **Context**: Refer to this file for project structure context
 2. **Patterns**: Follow existing code patterns in `cli.py` and `utils.py`
