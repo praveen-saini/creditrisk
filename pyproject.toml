@@ -1,5 +1,5 @@
 [build-system]
-requires = ["hatchling"]
+requires = ["hatchling", "hatch-requirements-txt"]
 build-backend = "hatchling.build"
 
 [project]
@@ -19,11 +19,11 @@ classifiers = [
     "Typing :: Typed",
 ]
 license = {text = "MIT"}
-dependencies = [
-  "typer",
-  "rich",
-]
+dynamic = ["dependencies"]
 requires-python = ">= 3.12"
+
+[tool.hatch.metadata.dependencies]
+dependencies = "requirements.txt"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/creditrisk"]
@@ -36,6 +36,8 @@ dev = [
 ]
 lint = [
     "ruff",
+    "black",
+    "pre-commit",
 ]
 test = [
     "coverage",
@@ -62,6 +64,10 @@ creditrisk = "creditrisk.cli:app"
 # All rules are enabled as "error" by default; no need to specify unless overriding.
 # Example override: relax a rule for the entire project (uncomment if needed).
 # rules.TY015 = "warn"  # For invalid-argument-type, warn instead of error.
+
+[tool.black]
+line-length = 120
+target-version = ["py312"]
 
 [tool.ruff]
 line-length = 120
