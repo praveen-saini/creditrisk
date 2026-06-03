@@ -149,19 +149,26 @@ just docs-serve
 
 ### Available Commands
 ```bash
-# Run CLI
-creditrisk --help
+# Setup development environment
+just setup
 
-# Development workflow
-just fmt          # Format code
-just lint         # Lint code
-just typecheck    # Type checking
-just test         # Run tests
-just qa           # All checks
+# Run code quality checks
+just qa
+
+# View all available commands
+just list
+
+# Other common commands
+just fmt           # Format code (via black/ruff)
+just lint          # Lint code (via ruff)
+just test          # Run tests
+just testall       # Test on Python 3.12, 3.13, 3.14
+just type-check    # Type checking
+just coverage      # Generate coverage report
 
 # Documentation
-just docs-build   # Build docs
-just docs-serve   # Serve locally at :8000
+just docs-build    # Build docs
+just docs-serve    # Serve locally at :8000
 ```
 
 ---

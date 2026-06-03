@@ -31,22 +31,26 @@ To set up for local development:
 git clone git@github.com:your_username/creditrisk.git
 cd creditrisk
 
-# Install in editable mode with live updates
-uv tool install --editable .
+# Setup development environment (installs deps + pre-commit hooks)
+just setup
 ```
-
-This installs the CLI globally but with live updates - any changes you make to the source code are immediately available when you run `creditrisk`.
 
 Run tests:
 
 ```bash
-uv run pytest
+just test
 ```
 
 Run quality checks (format, lint, type check, test):
 
 ```bash
 just qa
+```
+
+See all available commands:
+
+```bash
+just list
 ```
 
 ## Author

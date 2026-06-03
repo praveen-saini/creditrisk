@@ -9,6 +9,15 @@ alias c := clean
 alias d := docs-serve
 alias t := test
 alias tc := type-check
+alias setup := setup-dev
+
+# Setup development environment and install pre-commit hooks
+setup-dev:
+    @echo "Setting up development environment..."
+    uv sync --group dev --group docs
+    @echo "Installing pre-commit hooks..."
+    uv run pre-commit install
+    @echo "Development environment ready! ✓"
 
 # Type check the project with ty
 type-check:
@@ -24,11 +33,14 @@ type-check-watch:
 
 # Run all the formatting, linting, and testing commands
 qa:
+    @echo "Running code quality checks..."
+    uv run --python=3.14 black .
     uv run --python=3.14 ruff format .
     uv run --python=3.14 ruff check . --fix
     uv run --python=3.14 ruff check --select I --fix .
     uv run --python=3.14 ty check --output-format=concise .
     uv run --python=3.14 pytest
+    @echo "All checks passed! ✓"
 
 # Run all the tests for all the supported Python versions
 testall:
