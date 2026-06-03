@@ -6,9 +6,13 @@ from django.shortcuts import render, redirect
 from django.contrib.auth import authenticate, login, logout
 from django.contrib.auth.decorators import login_required
 from django.conf import settings
+from django.contrib.auth.models import User
 
 
 def login_view(request):
+
+    if request.user.is_authenticated:
+        return redirect("home")
 
     if request.method == "POST":
 
@@ -22,7 +26,9 @@ def login_view(request):
         )
 
         if user is not None:
+
             login(request, user)
+
             return redirect("home")
 
         return render(
@@ -31,7 +37,10 @@ def login_view(request):
             {"error": "Invalid credentials"}
         )
 
-    return render(request, "dashboard/login.html")
+    return render(
+        request,
+        "dashboard/login.html"
+    )
 
 
 @login_required
@@ -102,7 +111,7 @@ def blog_view(request):
                         preview = line
 
                         if len(preview) > 180:
-                            preview = preview[:180] + "..."
+                            preview = preview[:140] + "..."
 
                         break
 
@@ -123,7 +132,10 @@ def blog_view(request):
     return render(
         request,
         "dashboard/blog.html",
-        {"files": files}
+        {
+            "files": files,
+            "count": len(files)
+        }
     )
 
 
@@ -205,7 +217,7 @@ def datasets_view(request):
                         preview = line
 
                         if len(preview) > 180:
-                            preview = preview[:180] + "..."
+                            preview = preview[:140] + "..."
 
                         break
 
@@ -221,7 +233,10 @@ def datasets_view(request):
     return render(
         request,
         "dashboard/data.html",
-        {"files": files}
+        {
+            "files": files,
+            "count": len(files)
+        }
     )
 
 
@@ -254,3 +269,51 @@ def dataset_detail(request, filename):
 def logout_view(request):
     logout(request)
     return redirect('login')
+
+
+def register_view(request):
+
+    if request.user.is_authenticated:
+        return redirect("home")
+
+    if request.method == "POST":
+
+        username = request.POST["username"]
+        password = request.POST["password"]
+        confirm_password = request.POST["confirm_password"]
+
+        if password != confirm_password:
+
+            return render(
+                request,
+                "dashboard/register.html",
+                {
+                    "error":
+                    "Passwords do not match"
+                }
+            )
+
+        if User.objects.filter(
+            username=username
+        ).exists():
+
+            return render(
+                request,
+                "dashboard/register.html",
+                {
+                    "error":
+                    "Username already exists"
+                }
+            )
+
+        User.objects.create_user(
+            username=username,
+            password=password
+        )
+
+        return redirect("login")
+
+    return render(
+        request,
+        "dashboard/register.html"
+    )

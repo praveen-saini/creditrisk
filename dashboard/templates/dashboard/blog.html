@@ -2,7 +2,9 @@
 
 {% block content %}
 
-<h1>Stories</h1>
+<h2>
+    Research & Insights · {{ count }} Articles
+</h2>
 
 {% for file in files %}
 
@@ -19,13 +21,15 @@ max-width:700px;
     <p>
         {{ file.preview }}
     </p>
+    
+    <p>
+        {{ file.read_time }}
+    </p>
 
-    <small>{{ file.read_time }}</small>
-
-    <br><br>
+    <hr>
 
     <a href="/blog/{{ file.name }}/">
-        Read More
+        Read More →
     </a>
 
 </div>

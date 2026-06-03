@@ -13,4 +13,6 @@ urlpatterns = [
     path('data/<str:filename>/', views.dataset_detail, name='data_detail'),
 
     path('logout/', views.logout_view, name='logout'),
+
+    path('register/', views.register_view, name='register'),
 ]

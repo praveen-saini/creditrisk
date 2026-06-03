@@ -2,7 +2,9 @@
 
 {% block content %}
 
-<h1>Data Library</h1>
+<h2>
+    Dataset Repository · {{ count }} Datasets
+</h2>
 
 {% for file in files %}
 
@@ -20,14 +22,10 @@ max-width:700px;
         {{ file.preview }}
     </p>
 
-    <small>
-        {{ file.word_count }} words
-    </small>
-
-    <br><br>
+    <hr>
 
     <a href="/data/{{ file.name }}/">
-        Explore Dataset
+        Explore Dataset →
     </a>
 
 </div>

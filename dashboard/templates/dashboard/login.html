@@ -22,10 +22,6 @@
 
         <h1>Welcome to CreditRisk</h1>
 
-        <p>
-            Predict. Explore. Learn.
-        </p>
-
         <form method="POST">
 
             {% csrf_token %}
@@ -72,6 +68,11 @@
             >
                 Sign In
             </button>
+            <br><br>
+
+            <a href="/register/">
+                Don't have an account? Create one
+            </a>
 
         </form>
 
