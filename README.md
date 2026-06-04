@@ -57,3 +57,6 @@ just list
 
 credit risk prediction platform was created in 2026 .
 
+# Run Django app
+python manage.py runserver
+
