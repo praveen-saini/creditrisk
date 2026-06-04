@@ -1,0 +1,96 @@
+{% extends "dashboard/base.html" %}
+
+{% block content %}
+
+<div
+    style="
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:70vh;
+    "
+>
+
+    <div
+        style="
+        width:450px;
+        border:1px solid #ddd;
+        border-radius:12px;
+        padding:40px;
+        "
+    >
+
+        <h1>Welcome to CreditRisk</h1>
+
+        <form method="POST">
+
+            {% csrf_token %}
+
+            <label>Username</label>
+
+            <br><br>
+
+            <input
+                type="text"
+                name="username"
+                style="
+                width:100%;
+                padding:10px;
+                box-sizing:border-box;
+                "
+            >
+
+            <br><br>
+
+            <label>Password</label>
+
+            <br><br>
+
+            <input
+                type="password"
+                name="password"
+                style="
+                width:100%;
+                padding:10px;
+                box-sizing:border-box;
+                "
+            >
+
+            <br><br>
+
+            <button
+                type="submit"
+                style="
+                width:100%;
+                padding:12px;
+                cursor:pointer;
+                "
+            >
+                Sign In
+            </button>
+            <br><br>
+
+            <a href="/register/">
+                Don't have an account? Create one
+            </a>
+
+        </form>
+
+        {% if error %}
+
+            <p
+                style="
+                color:red;
+                margin-top:15px;
+                "
+            >
+                {{ error }}
+            </p>
+
+        {% endif %}
+
+    </div>
+
+</div>
+
+{% endblock %}
