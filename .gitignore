@@ -219,3 +219,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ML model files
+*.pkl
+src/creditrisk/models/lr/*.pkl
+src/creditrisk/models/rf/*.pkl*.pkl

@@ -31,6 +31,11 @@ model_df = df1[
     ]
 ].copy()
 
+# Convert categorical values to stripped strings and replace code '09'
+model_df["State"] = model_df["State"].astype(object).str.strip()
+model_df["credit_agency"] = model_df["credit_agency"].astype(object).str.strip().replace("09", "government")
+model_df["loan_purpose"] = model_df["loan_purpose"].astype(object).str.strip()
+
 model_df = model_df[
     model_df["credit_agency"].notna()
 ]

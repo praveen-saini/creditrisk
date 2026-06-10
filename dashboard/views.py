@@ -7,8 +7,14 @@ from django.contrib.auth import authenticate, login, logout
 from django.contrib.auth.decorators import login_required
 from django.conf import settings
 from django.contrib.auth.models import User
-from src.creditrisk.models.predictors import (predict_interest_rate,
-get_states,get_credit_agencies,get_loan_purposes
+from src.creditrisk.models.lr.predictors import (
+    predict_interest_rate,
+    get_states,
+    get_credit_agencies,
+    get_loan_purposes
+)
+from src.creditrisk.models.rf.rf_predictors import (predict_interest_rate_rf,
+    get_loan_tenures
 )
 
 def login_view(request):
@@ -73,63 +79,65 @@ def blog_view(request):
 
     if os.path.exists(research_path):
 
-        for file in os.listdir(research_path):
+        for root, dirs, filenames in os.walk(research_path):
 
-            if file.endswith(".md"):
+            for filename in filenames:
 
-                filepath = os.path.join(
-                    research_path,
-                    file
-                )
+                if filename.endswith(".md"):
 
-                with open(
-                    filepath,
-                    "r",
-                    encoding="utf-8"
-                ) as f:
+                    filepath = os.path.join(root, filename)
+                    rel_path = os.path.relpath(filepath, research_path)
 
-                    content = f.read()
+                    with open(
+                        filepath,
+                        "r",
+                        encoding="utf-8"
+                    ) as f:
 
-                lines = [
-                    line.strip()
-                    for line in content.splitlines()
-                    if line.strip()
-                ]
+                        content = f.read()
 
-                title = file.replace(
-                    ".md",
-                    ""
-                ).replace(
-                    "-",
-                    " "
-                ).title()
+                    lines = [
+                        line.strip()
+                        for line in content.splitlines()
+                        if line.strip()
+                    ]
 
-                preview = "Click to explore this article."
+                    title = filename.replace(
+                        ".md",
+                        ""
+                    ).replace(
+                        "-",
+                        " "
+                    ).title()
 
-                for line in lines:
+                    preview = "Click to explore this article."
 
-                    if not line.startswith("#"):
+                    for line in lines:
 
-                        preview = line
+                        if not line.startswith("#"):
 
-                        if len(preview) > 180:
-                            preview = preview[:140] + "..."
+                            preview = line
 
-                        break
+                            if len(preview) > 180:
+                                preview = preview[:140] + "..."
 
-                word_count = len(content.split())
+                            break
 
-                read_time = max(
-                    1,
-                    round(word_count / 200)
-                )
+                    word_count = len(content.split())
 
-                files.append({
-                    "name": file,
-                    "title": title,
-                    "preview": preview,
-                    "read_time": f"{read_time} min read"
-                })
+                    read_time = max(
+                        1,
+                        round(word_count / 200)
+                    )
+
+                    files.append({
+                        "name": rel_path,
+                        "title": title,
+                        "preview": preview,
+                        "read_time": f"{read_time} min read"
+                    })
+
+        files.sort(key=lambda x: x["title"])
 
     return render(
         request,
@@ -326,21 +334,52 @@ def interest_predictor_view(request):
 
     prediction = None
 
+    model_type = request.GET.get(
+        "model_type",
+        "linear"
+    )
+
     states = get_states()
     credit_agencies = get_credit_agencies()
     loan_purposes = get_loan_purposes()
+    loan_tenures = get_loan_tenures()
 
     if request.method == "POST":
+
+        model_type = request.POST["model_type"]
 
         state = request.POST["state"]
         credit_agency = request.POST["credit_agency"]
         loan_purpose = request.POST["loan_purpose"]
 
-        prediction = predict_interest_rate(
-            state,
-            credit_agency,
-            loan_purpose
-        )
+        if model_type == "linear":
+
+            prediction = predict_interest_rate(
+                state,
+                credit_agency,
+                loan_purpose
+            )
+
+        else:
+
+            loan_tenure = request.POST["loan_tenure"]
+
+            original_loan_amount = float(
+                request.POST["original_loan_amount"]
+            )
+
+            is_loan_secured = request.POST[
+                "is_loan_secured"
+            ]
+
+            prediction = predict_interest_rate_rf(
+                state,
+                credit_agency,
+                loan_purpose,
+                loan_tenure,
+                original_loan_amount,
+                is_loan_secured
+            )
 
     return render(
         request,
@@ -350,5 +389,7 @@ def interest_predictor_view(request):
             "states": states,
             "credit_agencies": credit_agencies,
             "loan_purposes": loan_purposes,
+            "loan_tenures": loan_tenures,
+            "model_type": model_type,
         }
     )

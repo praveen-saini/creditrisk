@@ -4,8 +4,47 @@
 
 <h1>Interest Rate Predictor</h1>
 
+<form method="get">
+
+    <label>Model</label><br>
+
+    <select name="model_type">
+
+        <option value="linear"
+            {% if model_type == "linear" %}
+                selected
+            {% endif %}
+        >
+            Linear Regression
+        </option>
+
+        <option value="random_forest"
+            {% if model_type == "random_forest" %}
+                selected
+            {% endif %}
+        >
+            Random Forest
+        </option>
+
+    </select>
+
+    <button type="submit">
+        Load Model
+    </button>
+
+</form>
+
+<hr>
+
 <form method="post">
+
     {% csrf_token %}
+
+    <input
+        type="hidden"
+        name="model_type"
+        value="{{ model_type }}"
+    >
 
     <p>
         <label>State</label><br>
@@ -34,6 +73,36 @@
         </select>
     </p>
 
+    {% if model_type == "random_forest" %}
+
+    <p>
+        <label>Loan Tenure</label><br>
+        <select name="loan_tenure">
+            {% for tenure in loan_tenures %}
+                <option value="{{ tenure }}">{{ tenure }}</option>
+            {% endfor %}
+        </select>
+    </p>
+
+    <p>
+        <label>Original Loan Amount</label><br>
+        <input
+            type="number"
+            name="original_loan_amount"
+            required
+        >
+    </p>
+
+    <p>
+        <label>Is Loan Secured?</label><br>
+        <select name="is_loan_secured">
+            <option value="1">Yes</option>
+            <option value="2">No</option>
+        </select>
+    </p>
+
+    {% endif %}
+
     <button type="submit">
         Predict Interest Rate
     </button>
@@ -41,10 +110,12 @@
 </form>
 
 {% if prediction %}
+
     <h2>
         Predicted Interest Rate:
         {{ prediction|floatformat:2 }}%
     </h2>
+
 {% endif %}
 
 {% endblock %}

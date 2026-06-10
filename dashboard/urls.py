@@ -7,7 +7,7 @@ urlpatterns = [
     path('dashboard/', views.home_view, name='home'),
 
     path('blog/', views.blog_view, name='blog'),
-    path('blog/<str:filename>/', views.blog_detail, name='blog_detail'),
+    path('blog/<path:filename>/', views.blog_detail, name='blog_detail'),
 
     path('data/', views.datasets_view, name='data'),
     path('data/<str:filename>/', views.dataset_detail, name='data_detail'),
