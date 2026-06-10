@@ -15,4 +15,8 @@ urlpatterns = [
     path('logout/', views.logout_view, name='logout'),
 
     path('register/', views.register_view, name='register'),
+
+    path(
+    "interest-predictor/",views.interest_predictor_view,name="interest_predictor"
+),
 ]

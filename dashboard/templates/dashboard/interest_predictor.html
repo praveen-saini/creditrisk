@@ -1,0 +1,50 @@
+{% extends "dashboard/base.html" %}
+
+{% block content %}
+
+<h1>Interest Rate Predictor</h1>
+
+<form method="post">
+    {% csrf_token %}
+
+    <p>
+        <label>State</label><br>
+        <select name="state">
+            {% for state in states %}
+                <option value="{{ state }}">{{ state }}</option>
+            {% endfor %}
+        </select>
+    </p>
+
+    <p>
+        <label>Credit Agency</label><br>
+        <select name="credit_agency">
+            {% for agency in credit_agencies %}
+                <option value="{{ agency }}">{{ agency }}</option>
+            {% endfor %}
+        </select>
+    </p>
+
+    <p>
+        <label>Loan Purpose</label><br>
+        <select name="loan_purpose">
+            {% for purpose in loan_purposes %}
+                <option value="{{ purpose }}">{{ purpose }}</option>
+            {% endfor %}
+        </select>
+    </p>
+
+    <button type="submit">
+        Predict Interest Rate
+    </button>
+
+</form>
+
+{% if prediction %}
+    <h2>
+        Predicted Interest Rate:
+        {{ prediction|floatformat:2 }}%
+    </h2>
+{% endif %}
+
+{% endblock %}

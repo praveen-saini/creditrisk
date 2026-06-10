@@ -7,7 +7,9 @@ from django.contrib.auth import authenticate, login, logout
 from django.contrib.auth.decorators import login_required
 from django.conf import settings
 from django.contrib.auth.models import User
-from src.models.predictors import predict_interest_rate
+from src.creditrisk.models.predictors import (predict_interest_rate,
+get_states,get_credit_agencies,get_loan_purposes
+)
 
 def login_view(request):
 
@@ -316,4 +318,37 @@ def register_view(request):
     return render(
         request,
         "dashboard/register.html"
+    )
+
+
+@login_required
+def interest_predictor_view(request):
+
+    prediction = None
+
+    states = get_states()
+    credit_agencies = get_credit_agencies()
+    loan_purposes = get_loan_purposes()
+
+    if request.method == "POST":
+
+        state = request.POST["state"]
+        credit_agency = request.POST["credit_agency"]
+        loan_purpose = request.POST["loan_purpose"]
+
+        prediction = predict_interest_rate(
+            state,
+            credit_agency,
+            loan_purpose
+        )
+
+    return render(
+        request,
+        "dashboard/interest_predictor.html",
+        {
+            "prediction": prediction,
+            "states": states,
+            "credit_agencies": credit_agencies,
+            "loan_purposes": loan_purposes,
+        }
     )

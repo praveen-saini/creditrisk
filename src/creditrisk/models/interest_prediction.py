@@ -133,13 +133,27 @@ with open("interest_rate_model.pkl", "wb") as f:
 with open("interest_rate_encoder.pkl", "wb") as f:
     pickle.dump(encoder, f)
 
-
-if __name__ == "__main__":
-    print("Training complete.")
 states = sorted(model_df["State"].unique())
 credit_agencies = sorted(model_df["credit_agency"].unique())
 loan_purposes = sorted(model_df["loan_purpose"].unique())
 
+with open("dropdowns.pkl", "wb") as f:
+    pickle.dump(
+        {
+            "states": states,
+            "credit_agencies": credit_agencies,
+            "loan_purposes": loan_purposes
+        },
+        f
+    )
+
+    
+
 print(f"States: {len(states)}")
 print(f"Credit Agencies: {len(credit_agencies)}")
 print(f"Loan Purposes: {len(loan_purposes)}")
+
+
+
+if __name__ == "__main__":
+    print("Training complete.")
