@@ -1,164 +1,154 @@
+
+import pickle
+import numpy as np
 import pandas as pd
-df1 = pd.read_spss("Visit2  Level - 14 (Block 12) - particulars of cash loans payable by the household to institutional, non-institutional agencies as on the date of survey and transactions of loans.sav")
 
+from sklearn.compose   import ColumnTransformer
+from sklearn.linear_model   import LinearRegression
+from sklearn.metrics        import mean_absolute_error, mean_squared_error, r2_score
+from sklearn.model_selection import train_test_split
+from sklearn.pipeline       import Pipeline
+from sklearn.preprocessing  import FunctionTransformer, OneHotEncoder
 
-df1 = df1.rename(columns={
-    "b12q2": "year_of_borrowing",
-    "b12q3": "loan_remained_unpaid",
-    "b12q4": "original_loan_amount",
-    "b12q5": "credit_agency",
-    "b12q6": "lending_scheme",
-    "b12q7": "loan_tenure",
-    "b12q8": "interest_type",
-    "b12q9": "annual_interest_rate",
+RAW_FILE = (
+    "Visit2  Level - 14 (Block 12) - particulars of cash loans payable "
+    "by the household to institutional, non-institutional agencies as on "
+    "the date of survey and transactions of loans.sav"
+)
+
+RENAME_MAP = {
+    "b12q2":  "year_of_borrowing",
+    "b12q3":  "loan_remained_unpaid",
+    "b12q4":  "original_loan_amount",
+    "b12q5":  "credit_agency",
+    "b12q6":  "lending_scheme",
+    "b12q7":  "loan_tenure",
+    "b12q8":  "interest_type",
+    "b12q9":  "annual_interest_rate",
     "b12q10": "loan_purpose",
     "b12q11": "is_loan_secured",
     "b12q12": "amount_repaid",
     "b12q13": "amount_written_off",
     "b12q14": "outstanding_amount",
-    "b12q15": "outstanding_amount_2018"
-})
+    "b12q15": "outstanding_amount_2018",
+}
 
-import numpy as np
-
-# Create modeling dataset
-model_df = df1[
-    [
-        "State",
-        "credit_agency",
-        "loan_purpose",
-        "annual_interest_rate"
-    ]
-].copy()
-
-# Convert categorical values to stripped strings and replace code '09'
-model_df["State"] = model_df["State"].astype(object).str.strip()
-model_df["credit_agency"] = model_df["credit_agency"].astype(object).str.strip().replace("09", "government")
-model_df["loan_purpose"] = model_df["loan_purpose"].astype(object).str.strip()
-
-model_df = model_df[
-    model_df["credit_agency"].notna()
-]
-
-model_df = model_df[
-    model_df["credit_agency"] != ""
-]
-
-model_df = model_df[
-    model_df["loan_purpose"].notna()
-]
-
-model_df = model_df[
-    model_df["loan_purpose"] != ""
-]
-
-model_df = model_df.dropna(
-    subset=["annual_interest_rate"]
-)
-
-model_df["log_interest_rate"] = np.log1p(
-    model_df["annual_interest_rate"]
-)
-
-X = model_df[
-    [
-        "State",
-        "credit_agency",
-        "loan_purpose"
-    ]
-]
-
-Y = model_df["log_interest_rate"]
-
-from sklearn.model_selection import train_test_split
-
-X_train, X_test, Y_train, Y_test = train_test_split(
-    X,
-    Y,
-    test_size=0.2,
-    random_state=42
-)
-
-from sklearn.preprocessing import OneHotEncoder
-
-encoder = OneHotEncoder(
-    drop="first",
-    handle_unknown="ignore"
-)
-
-X_train_encoded = encoder.fit_transform(X_train)
-X_test_encoded = encoder.transform(X_test)
-
-from sklearn.linear_model import LinearRegression
-
-model = LinearRegression()
-
-model.fit(
-    X_train_encoded,
-    Y_train
-)
-
-pred_log = model.predict(X_test_encoded)
-
-pred_rate = np.expm1(pred_log)
-actual_rate = np.expm1(Y_test)
-
-from sklearn.metrics import (
-    mean_absolute_error,
-    mean_squared_error,
-    r2_score
-)
-
-mae = mean_absolute_error(
-    actual_rate,
-    pred_rate
-)
-
-r2 = r2_score(
-    actual_rate,
-    pred_rate
-)
-rmse = np.sqrt(
-    mean_squared_error(
-        actual_rate,
-        pred_rate
-    )
-)
+FEATURES = ["State", "credit_agency", "loan_purpose"]
+TARGET   = "annual_interest_rate"
 
 
-print("RMSE:", rmse)
-print("MAE:", mae)
-print("R2:", r2)
-
-import pickle
-
-with open("interest_rate_model.pkl", "wb") as f:
-    pickle.dump(model, f)
-
-with open("interest_rate_encoder.pkl", "wb") as f:
-    pickle.dump(encoder, f)
-
-states = sorted(model_df["State"].unique())
-credit_agencies = sorted(model_df["credit_agency"].unique())
-loan_purposes = sorted(model_df["loan_purpose"].unique())
-
-with open("dropdowns.pkl", "wb") as f:
-    pickle.dump(
-        {
-            "states": states,
-            "credit_agencies": credit_agencies,
-            "loan_purposes": loan_purposes
-        },
-        f
-    )
+def load_and_clean(filepath: str) -> pd.DataFrame:
+    """
+    Load the SPSS file, rename columns, clean categoricals,
+    and drop rows with missing target or missing features.
+    """
+    df = pd.read_spss(filepath).rename(columns=RENAME_MAP)
 
     
+    for col in FEATURES:
+        df[col] = df[col].astype(object).str.strip()
 
-print(f"States: {len(states)}")
-print(f"Credit Agencies: {len(credit_agencies)}")
-print(f"Loan Purposes: {len(loan_purposes)}")
 
+    df["credit_agency"] = df["credit_agency"].replace("09", "government")
+
+
+    df = (
+        df[FEATURES + [TARGET]]
+        .replace("", np.nan)       
+        .dropna()                  
+    )
+
+    return df
+
+
+
+
+def log1p_transform(y):
+    return np.log1p(y)
+
+def expm1_inverse(y):
+    return np.expm1(y)
+
+
+
+def build_pipeline() -> Pipeline:
+
+    preprocessor = ColumnTransformer(
+        transformers=[
+            (
+                "ohe",
+                OneHotEncoder(drop="first", handle_unknown="ignore", sparse_output=False),
+                FEATURES,  
+            )
+        ],
+        remainder="drop",   
+    )
+
+    pipeline = Pipeline(
+        steps=[
+            ("preprocessor", preprocessor),
+            ("model",         LinearRegression()),
+        ]
+    )
+
+    return pipeline
+
+def evaluate(actual: np.ndarray, predicted: np.ndarray) -> dict:
+    """Return MAE, RMSE, R² on the original (non-log) scale."""
+    return {
+        "MAE":  mean_absolute_error(actual, predicted),
+        "RMSE": np.sqrt(mean_squared_error(actual, predicted)),
+        "R2":   r2_score(actual, predicted),
+    }
+
+
+def main():
+
+    print("Loading data …")
+    df = load_and_clean(RAW_FILE)
+    print(f"  Rows after cleaning: {len(df):,}")
+
+    X = df[FEATURES]
+    y = log1p_transform(df[TARGET])   # log-transform the target
+
+    
+    X_train, X_test, y_train, y_test = train_test_split(
+        X, y, test_size=0.2, random_state=42
+    )
+
+
+    print("Training pipeline …")
+    pipeline = build_pipeline()
+    pipeline.fit(X_train, y_train)
+
+    pred_log  = pipeline.predict(X_test)
+    pred_rate = expm1_inverse(pred_log)
+    actual_rate = expm1_inverse(y_test.values)
+
+    metrics = evaluate(actual_rate, pred_rate)
+    print("\n── Evaluation (original interest-rate scale) ──")
+    for name, val in metrics.items():
+        print(f"  {name}: {val:.4f}")
+
+    # 7-e  Save artefacts
+    print("\nSaving artefacts …")
+
+    with open("interest_rate_pipeline.pkl", "wb") as f:
+        pickle.dump(pipeline, f)
+
+    dropdowns = {
+        "states":          sorted(df["State"].unique().tolist()),
+        "credit_agencies": sorted(df["credit_agency"].unique().tolist()),
+        "loan_purposes":   sorted(df["loan_purpose"].unique().tolist()),
+    }
+    with open("dropdowns.pkl", "wb") as f:
+        pickle.dump(dropdowns, f)
+
+    print(f"  States:          {len(dropdowns['states'])}")
+    print(f"  Credit agencies: {len(dropdowns['credit_agencies'])}")
+    print(f"  Loan purposes:   {len(dropdowns['loan_purposes'])}")
+    print("\nTraining complete.")
 
 
 if __name__ == "__main__":
-    print("Training complete.")
+    main()
