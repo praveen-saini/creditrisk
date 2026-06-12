@@ -1,0 +1,16 @@
+visit,dataset,file_name,rows,columns,memory_usage_mb
+visit1,Level01,Level01.sav,116461,36,40.89
+visit1,Level02,Level02.sav,495573,37,169.62
+visit1,Level03,Level03.sav,116461,36,37.96
+visit1,Level04,Level04.sav,116461,26,28.65
+visit1,Level05,Level05.sav,216960,27,55.7
+visit1,Level06,Level06.sav,67765,27,17.38
+visit1,Level07,Level07.sav,236873,24,55.11
+visit1,Level08,Level08.sav,162217,24,37.74
+visit1,Level09,Level09.sav,186968,25,44.85
+visit1,Level10,Level10.sav,131885,24,31.13
+visit1,Level11,Level11.sav,63223,23,14.22
+visit1,Level12,Level12.sav,504309,26,125.02
+visit1,Level14,Level14.sav,178971,36,58.75
+visit1,Level16,Level16.sav,51680,28,13.6
+visit1,Level17,Level17.sav,51680,28,13.6
