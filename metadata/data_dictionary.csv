@@ -1,0 +1,428 @@
+visit,dataset,file_name,column_name,variable_label,column_role,is_primary_key,dtype,null_pct,unique_values,sample_values,min_value,max_value
+visit1,Level01,Level01.sav,HHID,Common Primary Key for household identification,identifier,True,str,0.0,116461,533352011 | 533353011 | 533353021 | 533353031 | 533353041,,
+visit1,Level01,Level01.sav,SchID,Schedule ID,identifier,False,str,0.0,1,771,,
+visit1,Level01,Level01.sav,FSU_Slno,FSU Serial No.,categorical,False,str,0.0,9873,53335 | 53337 | 53339 | 53332 | 53331,,
+visit1,Level01,Level01.sav,Round,Round,categorical,False,str,0.0,1,77,,
+visit1,Level01,Level01.sav,Schedule,Schedule,categorical,False,str,0.0,1,182,,
+visit1,Level01,Level01.sav,Sample,Sample,categorical,False,str,0.0,2,1 | ,,
+visit1,Level01,Level01.sav,Sector,Sector,categorical,False,str,0.0,2,1 | 2,,
+visit1,Level01,Level01.sav,NSS_Region,NSS-Region,categorical,False,str,0.0,88,012 | 011 | 013 | 014 | 022,,
+visit1,Level01,Level01.sav,State,State,categorical,False,str,0.0,36,01 | 02 | 03 | 04 | 05,,
+visit1,Level01,Level01.sav,State_District,State_District,categorical,False,str,0.0,682,0105 | 0106 | 0107 | 0116 | 0117,,
+visit1,Level01,Level01.sav,District,District,categorical,False,str,0.0,71,05 | 06 | 07 | 16 | 17,,
+visit1,Level01,Level01.sav,Stratum,Stratum,categorical,False,str,0.0,80,05 | 06 | 07 | 16 | 17,,
+visit1,Level01,Level01.sav,SubStratumNo,Sub-Stratum,categorical,False,str,0.0,51,31 | 32 | 21 | 11 | 33,,
+visit1,Level01,Level01.sav,SubRound,Sub-Round,categorical,False,str,0.0,2,1 | 2,,
+visit1,Level01,Level01.sav,FODSubRegion,FOD Sub-Region,categorical,False,str,0.0,169,0110 | 0111 | 0122 | 0120 | 0121,,
+visit1,Level01,Level01.sav,SSS,Second-stage-stratum no.,categorical,False,str,0.0,6,2 | 3 | 5 | 6 | 4,,
+visit1,Level01,Level01.sav,hh_no,Sample hhld. No.,categorical,False,str,0.0,12,01 | 02 | 03 | 04 | 05,,
+visit1,Level01,Level01.sav,visitNo,Visit number,categorical,False,str,0.0,1,1,,
+visit1,Level01,Level01.sav,Level,Level,categorical,False,str,0.0,1,01,,
+visit1,Level01,Level01.sav,Informant_Slno,Informant Sl.No.,categorical,False,str,0.0,20,01 | 03 | 02 | 99 | 06,,
+visit1,Level01,Level01.sav,Resp_Code,Response Code,categorical,False,str,0.0,5,1 | 2 | 3 | 4 | 9,,
+visit1,Level01,Level01.sav,Survey_Code,Survey Code,categorical,False,str,0.0,2,1 | 2,,
+visit1,Level01,Level01.sav,Substn_Code,Substitution Code/ Casualty code,categorical,False,str,0.0,5, | 2 | 1 | 3 | 9,,
+visit1,Level01,Level01.sav,b2q1aii,Employee code,categorical,False,str,0.0,1205, | 7898 | 5948 | 6763 | NA,,
+visit1,Level01,Level01.sav,b2q1aii2,Employee code,categorical,False,str,0.0,1149,3741 | 4052 | 4049 | 4053 | 3890,,
+visit1,Level01,Level01.sav,b2q1bii,Employee code,categorical,False,str,0.0,451, | NA | na | 7715 | 7924,,
+visit1,Level01,Level01.sav,Survey_Date,Date of Survey,categorical,False,str,0.0,762,160319 | 200319 | 210319 | 190319 | 170319,,
+visit1,Level01,Level01.sav,Despatch_Date,Date of Despatch,categorical,False,str,0.0,570,050419 | 080519 | 060519 | 160219 | 100519,,
+visit1,Level01,Level01.sav,TimeToCanvass,Time to canvass(minutes),categorical,False,str,0.0,259,120 | 100 | 110 | 90 | 95,,
+visit1,Level01,Level01.sav,b2inv,No. of investigators(FI/ASO) in the team,categorical,False,str,0.0,6,1 | 2 | * | 0 | 3,,
+visit1,Level01,Level01.sav,b2remarks1,Remarks in block 15/16,categorical,False,str,0.0,3,2 | 1 | ,,
+visit1,Level01,Level01.sav,b2remarks2,Remarks in block 15/16,categorical,False,str,0.0,3,2 | 1 | ,,
+visit1,Level01,Level01.sav,b2remarks3,Remarks elsewhere in Sch.,categorical,False,str,0.0,2,2 | 1,,
+visit1,Level01,Level01.sav,b2remarks4,Remarks elsewhere in Sch.,categorical,False,str,0.0,3,2 | 1 | ,,
+visit1,Level01,Level01.sav,NSC,NSC,categorical,False,float64,0.0,5,2.0 | 1.0 | 16.0 | 4.0 | 7.0,1.0,16.0
+visit1,Level01,Level01.sav,MLT,Multiplier,numeric,False,float64,0.0,16809,31000.0 | 241800.0 | 434000.0 | 14450.0 | 121380.0,0.0,12874050.0
+visit1,Level02,Level02.sav,HHID,Common Primary Key for household identification,identifier,False,str,0.0,116461,533352011 | 533353011 | 533353021 | 533353031 | 533353041,,
+visit1,Level02,Level02.sav,SchID,Schedule ID,identifier,False,str,0.0,1,771,,
+visit1,Level02,Level02.sav,FSU_Slno,FSU Serial No.,categorical,False,str,0.0,9873,53335 | 53337 | 53339 | 53332 | 53331,,
+visit1,Level02,Level02.sav,Round,Round,categorical,False,str,0.0,1,77,,
+visit1,Level02,Level02.sav,Schedule,Schedule,categorical,False,str,0.0,1,182,,
+visit1,Level02,Level02.sav,Sample,Sample,categorical,False,str,0.0,2,1 | ,,
+visit1,Level02,Level02.sav,Sector,Sector,categorical,False,str,0.0,2,1 | 2,,
+visit1,Level02,Level02.sav,NSS_Region,NSS-Region,categorical,False,str,0.0,88,012 | 011 | 013 | 014 | 022,,
+visit1,Level02,Level02.sav,State,State,categorical,False,str,0.0,36,01 | 02 | 03 | 04 | 05,,
+visit1,Level02,Level02.sav,State_District,State_District,categorical,False,str,0.0,682,0105 | 0106 | 0107 | 0116 | 0117,,
+visit1,Level02,Level02.sav,District,District,categorical,False,str,0.0,71,05 | 06 | 07 | 16 | 17,,
+visit1,Level02,Level02.sav,Stratum,Stratum,categorical,False,str,0.0,80,05 | 06 | 07 | 16 | 17,,
+visit1,Level02,Level02.sav,SubStratumNo,Sub-Stratum,categorical,False,str,0.0,51,31 | 32 | 21 | 11 | 33,,
+visit1,Level02,Level02.sav,SubRound,Sub-Round,categorical,False,str,0.0,2,1 | 2,,
+visit1,Level02,Level02.sav,FODSubRegion,FOD Sub-Region,categorical,False,str,0.0,169,0110 | 0111 | 0122 | 0120 | 0121,,
+visit1,Level02,Level02.sav,SSS,Second-stage-stratum no.,categorical,False,str,0.0,6,2 | 3 | 5 | 6 | 4,,
+visit1,Level02,Level02.sav,hh_no,Sample hhld. No.,categorical,False,str,0.0,12,01 | 02 | 03 | 04 | 05,,
+visit1,Level02,Level02.sav,visitNo,Visit number,categorical,False,str,0.0,1,1,,
+visit1,Level02,Level02.sav,Level,Level,categorical,False,str,0.0,1,02,,
+visit1,Level02,Level02.sav,b3q1,Person serial no.,categorical,False,str,0.0,30,01 | 02 | 03 | 04 | 05,,
+visit1,Level02,Level02.sav,b3q3,Relation to head,categorical,False,str,0.0,9,1 | 2 | 5 | 8 | 3,,
+visit1,Level02,Level02.sav,b3q4,Gender,categorical,False,str,0.0,3,1 | 2 | 3,,
+visit1,Level02,Level02.sav,b3q5,Age,numeric,False,float64,0.0,110,65.0 | 60.0 | 35.0 | 29.0 | 23.0,0.0,110.0
+visit1,Level02,Level02.sav,b3q6,Highest educational level attained,categorical,False,str,0.0,12,01 | 04 | 02 | 06 | 05,,
+visit1,Level02,Level02.sav,b3q7,Holding deposit account in Commercial bank/RRB/Co-op bank,categorical,False,str,0.0,4,1 | 2 | 4 | 3,,
+visit1,Level02,Level02.sav,b3q8,Holding deposit account in Post Office,categorical,False,str,0.0,2,2 | 1,,
+visit1,Level02,Level02.sav,b3q9,Holding deposit account in Non-Banking Financial Company,categorical,False,float64,0.0,2,2.0 | 1.0,1.0,2.0
+visit1,Level02,Level02.sav,b3q10,Whether contributing to any Co-op Credit society/SHG/JLG,categorical,False,str,0.0,2,2 | 1,,
+visit1,Level02,Level02.sav,b3q11,Whether having any deposit in non-instt. Agency,categorical,False,str,0.0,2,2 | 1,,
+visit1,Level02,Level02.sav,b3q12,Whether owns any land,categorical,False,str,0.0,2,1 | 2,,
+visit1,Level02,Level02.sav,b3q13,Whether owns any agricultural land,categorical,False,str,0.0,3,1 |  | 2,,
+visit1,Level02,Level02.sav,b3q14,Whether holding a credit/debit card,categorical,False,str,0.0,3,2 |  | 1,,
+visit1,Level02,Level02.sav,b3q15,Whether used during last 365 days,categorical,False,str,0.0,3, | 1 | 2,,
+visit1,Level02,Level02.sav,b3q16,Whether having an e-wallet,categorical,False,str,0.0,3,2 |  | 1,,
+visit1,Level02,Level02.sav,b3q17,Whether used during last 365 days,categorical,False,str,0.0,3, | 1 | 2,,
+visit1,Level02,Level02.sav,NSC,NSC,categorical,False,float64,0.0,5,2.0 | 1.0 | 16.0 | 4.0 | 7.0,1.0,16.0
+visit1,Level02,Level02.sav,MLT,Multiplier,numeric,False,float64,0.0,16809,31000.0 | 241800.0 | 434000.0 | 14450.0 | 121380.0,0.0,12874050.0
+visit1,Level03,Level03.sav,HHID,Common Primary Key for household identification,identifier,True,str,0.0,116461,533352011 | 533353011 | 533353021 | 533353031 | 533353041,,
+visit1,Level03,Level03.sav,SchID,Schedule ID,identifier,False,str,0.0,1,771,,
+visit1,Level03,Level03.sav,FSU_Slno,FSU Serial No.,categorical,False,str,0.0,9873,53335 | 53337 | 53339 | 53332 | 53331,,
+visit1,Level03,Level03.sav,Round,Round,categorical,False,str,0.0,1,77,,
+visit1,Level03,Level03.sav,Schedule,Schedule,categorical,False,str,0.0,1,182,,
+visit1,Level03,Level03.sav,Sample,Sample,categorical,False,str,0.0,2,1 | ,,
+visit1,Level03,Level03.sav,Sector,Sector,categorical,False,str,0.0,2,1 | 2,,
+visit1,Level03,Level03.sav,NSS_Region,NSS-Region,categorical,False,str,0.0,88,012 | 011 | 013 | 014 | 022,,
+visit1,Level03,Level03.sav,State,State,categorical,False,str,0.0,36,01 | 02 | 03 | 04 | 05,,
+visit1,Level03,Level03.sav,State_District,State_District,categorical,False,str,0.0,682,0105 | 0106 | 0107 | 0116 | 0117,,
+visit1,Level03,Level03.sav,District,District,categorical,False,str,0.0,71,05 | 06 | 07 | 16 | 17,,
+visit1,Level03,Level03.sav,Stratum,Stratum,categorical,False,str,0.0,80,05 | 06 | 07 | 16 | 17,,
+visit1,Level03,Level03.sav,SubStratumNo,Sub-Stratum,categorical,False,str,0.0,51,31 | 32 | 21 | 11 | 33,,
+visit1,Level03,Level03.sav,SubRound,Sub-Round,categorical,False,str,0.0,2,1 | 2,,
+visit1,Level03,Level03.sav,FODSubRegion,FOD Sub-Region,categorical,False,str,0.0,169,0110 | 0111 | 0122 | 0120 | 0121,,
+visit1,Level03,Level03.sav,SSS,Second-stage-stratum no.,categorical,False,str,0.0,6,2 | 3 | 5 | 6 | 4,,
+visit1,Level03,Level03.sav,hh_no,Sample hhld. No.,categorical,False,str,0.0,12,01 | 02 | 03 | 04 | 05,,
+visit1,Level03,Level03.sav,visitNo,Visit number,categorical,False,str,0.0,1,1,,
+visit1,Level03,Level03.sav,Level,Level,categorical,False,str,0.0,1,03,,
+visit1,Level03,Level03.sav,b4q1,Household size,numeric,False,float64,0.0,28,5.0 | 4.0 | 2.0 | 7.0 | 1.0,1.0,30.0
+visit1,Level03,Level03.sav,b4q2,religion,categorical,False,float64,0.0,8,2.0 | 1.0 | 6.0 | 9.0 | 4.0,1.0,9.0
+visit1,Level03,Level03.sav,b4q3,Social group,categorical,False,float64,0.0,4,9.0 | 1.0 | 2.0 | 3.0,1.0,9.0
+visit1,Level03,Level03.sav,b4q4,Household type,categorical,False,float64,0.0,6,1.0 | 2.0 | 3.0 | 5.0 | 9.0,1.0,9.0
+visit1,Level03,Level03.sav,b4q5,area of homestead land possessed as on date (acres 0.00),numeric,False,float64,0.26,273,0.04 | 0.06 | 0.07 | 0.05 | 0.03,0.0,12.5
+visit1,Level03,Level03.sav,b4q6dot1,owned and possessed (acres 0.00),numeric,False,float64,15.91,1669,0.84 | 0.88 | 0.87 | 0.86 | 0.45,0.0,146.07
+visit1,Level03,Level03.sav,b4q6dot2,leased in (acres 0.00),numeric,False,float64,71.65,539,5.0 | 0.0 | 2.25 | 0.98 | 1.85,0.0,92.0
+visit1,Level03,Level03.sav,b4q6dot3,otherwise possessed (acres 0.00),numeric,False,float64,88.9,215,0.0 | 0.01 | 0.86 | 0.37 | 0.5,0.0,24.72
+visit1,Level03,Level03.sav,b4q6dot4,leased out (acres 0.00),numeric,False,float64,88.11,526,0.75 | 0.0 | 0.49 | 0.25 | 0.12,0.0,100.0
+visit1,Level03,Level03.sav,b4q7,whether operated any land for agricultural activities during last 365 days,categorical,False,float64,0.0,2,1.0 | 2.0,1.0,2.0
+visit1,Level03,Level03.sav,b4q8dot1,area operated by the household (acres 0.00),numeric,False,float64,56.78,1333,0.8 | 0.82 | 0.4 | 0.7 | 0.75,0.0,101.2
+visit1,Level03,Level03.sav,b4q8dot2,area operated under kitchen garden (acres 0.00),numeric,False,float64,82.61,59,0.0 | 0.03 | 0.01 | 0.06 | 0.05,0.0,8.0
+visit1,Level03,Level03.sav,b4q9dot1,Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY),categorical,False,str,0.0,17,0 | 1 | 2 | 3 | 00,,
+visit1,Level03,Level03.sav,b4q9dot2,Pradhan Mantri Suraksha Bima Yojana (PMSBY),categorical,False,str,0.0,18,0 | 1 | 2 | 3 | 5,,
+visit1,Level03,Level03.sav,b4q9dot3,Atal Pension Yojana (APY),categorical,False,str,0.0,11,0 | 2 | 1 | 00 | ,,
+visit1,Level03,Level03.sav,NSC,NSC,categorical,False,float64,0.0,5,2.0 | 1.0 | 16.0 | 4.0 | 7.0,1.0,16.0
+visit1,Level03,Level03.sav,MLT,Multiplier,numeric,False,float64,0.0,16809,31000.0 | 241800.0 | 434000.0 | 14450.0 | 121380.0,0.0,12874050.0
+visit1,Level04,Level04.sav,HHID,Common Primary Key for household identification,identifier,True,str,0.0,116461,533352011 | 533353011 | 533353021 | 533353031 | 533353041,,
+visit1,Level04,Level04.sav,SchID,Schedule ID,identifier,False,str,0.0,1,771,,
+visit1,Level04,Level04.sav,FSU_Slno,FSU Serial No.,categorical,False,str,0.0,9873,53335 | 53337 | 53339 | 53332 | 53331,,
+visit1,Level04,Level04.sav,Round,Round,categorical,False,str,0.0,1,77,,
+visit1,Level04,Level04.sav,Schedule,Schedule,categorical,False,str,0.0,1,182,,
+visit1,Level04,Level04.sav,Sample,Sample,categorical,False,str,0.0,2,1 | ,,
+visit1,Level04,Level04.sav,Sector,Sector,categorical,False,str,0.0,2,1 | 2,,
+visit1,Level04,Level04.sav,NSS_Region,NSS-Region,categorical,False,str,0.0,88,012 | 011 | 013 | 014 | 022,,
+visit1,Level04,Level04.sav,State,State,categorical,False,str,0.0,36,01 | 02 | 03 | 04 | 05,,
+visit1,Level04,Level04.sav,State_District,State_District,categorical,False,str,0.0,682,0105 | 0106 | 0107 | 0116 | 0117,,
+visit1,Level04,Level04.sav,District,District,categorical,False,str,0.0,71,05 | 06 | 07 | 16 | 17,,
+visit1,Level04,Level04.sav,Stratum,Stratum,categorical,False,str,0.0,80,05 | 06 | 07 | 16 | 17,,
+visit1,Level04,Level04.sav,SubStratumNo,Sub-Stratum,categorical,False,str,0.0,51,31 | 32 | 21 | 11 | 33,,
+visit1,Level04,Level04.sav,SubRound,Sub-Round,categorical,False,str,0.0,2,1 | 2,,
+visit1,Level04,Level04.sav,FODSubRegion,FOD Sub-Region,categorical,False,str,0.0,169,0110 | 0111 | 0122 | 0120 | 0121,,
+visit1,Level04,Level04.sav,SSS,Second-stage-stratum no.,categorical,False,str,0.0,6,2 | 3 | 5 | 6 | 4,,
+visit1,Level04,Level04.sav,hh_no,Sample hhld. No.,categorical,False,str,0.0,12,01 | 02 | 03 | 04 | 05,,
+visit1,Level04,Level04.sav,visitNo,Visit number,categorical,False,str,0.0,1,1,,
+visit1,Level04,Level04.sav,Level,Level,categorical,False,str,0.0,1,04,,
+visit1,Level04,Level04.sav,b4q10dot1,usual consumer expenditure in a month for household purposes out of purchase (A),numeric,False,float64,0.0,5343,12000.0 | 9500.0 | 5000.0 | 13500.0 | 12500.0,0.0,700000.0
+visit1,Level04,Level04.sav,b4q10dot2,imputed value of usual consumption in a month from home grown stock (B),numeric,False,float64,9.4,1033,2850.0 | 2200.0 | 1250.0 | 2800.0 | 2250.0,0.0,100000.0
+visit1,Level04,Level04.sav,b4q10dot3,"imputed value of usual consumption in a month from wages in kind, free collection, gifts, etc (C )",numeric,False,float64,9.77,658,150.0 | 300.0 | 250.0 | 200.0 | 350.0,0.0,200000.0
+visit1,Level04,Level04.sav,b4q10dot4,expenditure on purchase of household durable during last 365 days (D),numeric,False,float64,7.13,3140,0.0 | 12000.0 | 20000.0 | 60000.0 | 6000.0,0.0,2650000.0
+visit1,Level04,Level04.sav,b4q10dot5,usual monthly consumer expenditure E: [A+B+C+(D/12)],numeric,False,float64,0.0,12566,15000.0 | 12000.0 | 6500.0 | 12500.0 | 1500.0,300.0,710000.0
+visit1,Level04,Level04.sav,NSC,NSC,categorical,False,float64,0.0,5,2.0 | 1.0 | 16.0 | 4.0 | 7.0,1.0,16.0
+visit1,Level04,Level04.sav,MLT,Multiplier,numeric,False,float64,0.0,16809,31000.0 | 241800.0 | 434000.0 | 14450.0 | 121380.0,0.0,12874050.0
+visit1,Level05,Level05.sav,HHID,Common Primary Key for household identification,identifier,False,str,0.0,71400,533352011 | 533353011 | 533353021 | 533353031 | 533353041,,
+visit1,Level05,Level05.sav,SchID,Schedule ID,identifier,False,str,0.0,1,771,,
+visit1,Level05,Level05.sav,FSU_Slno,FSU Serial No.,categorical,False,str,0.0,8277,53335 | 53337 | 53339 | 53332 | 53331,,
+visit1,Level05,Level05.sav,Round,Round,categorical,False,str,0.0,1,77,,
+visit1,Level05,Level05.sav,Schedule,Schedule,categorical,False,str,0.0,1,182,,
+visit1,Level05,Level05.sav,Sample,Sample,categorical,False,str,0.0,2,1 | ,,
+visit1,Level05,Level05.sav,Sector,Sector,categorical,False,str,0.0,2,1 | 2,,
+visit1,Level05,Level05.sav,NSS_Region,NSS-Region,categorical,False,str,0.0,88,012 | 011 | 013 | 014 | 022,,
+visit1,Level05,Level05.sav,State,State,categorical,False,str,0.0,36,01 | 02 | 03 | 04 | 05,,
+visit1,Level05,Level05.sav,State_District,State_District,categorical,False,str,0.0,681,0105 | 0106 | 0107 | 0116 | 0117,,
+visit1,Level05,Level05.sav,District,District,categorical,False,str,0.0,71,05 | 06 | 07 | 16 | 17,,
+visit1,Level05,Level05.sav,Stratum,Stratum,categorical,False,str,0.0,80,05 | 06 | 07 | 16 | 17,,
+visit1,Level05,Level05.sav,SubStratumNo,Sub-Stratum,categorical,False,str,0.0,51,31 | 32 | 21 | 11 | 33,,
+visit1,Level05,Level05.sav,SubRound,Sub-Round,categorical,False,str,0.0,2,1 | 2,,
+visit1,Level05,Level05.sav,FODSubRegion,FOD Sub-Region,categorical,False,str,0.0,169,0110 | 0111 | 0122 | 0120 | 0121,,
+visit1,Level05,Level05.sav,SSS,Second-stage-stratum no.,categorical,False,str,0.0,6,2 | 3 | 5 | 6 | 4,,
+visit1,Level05,Level05.sav,hh_no,Sample hhld. No.,categorical,False,str,0.0,12,01 | 02 | 03 | 04 | 05,,
+visit1,Level05,Level05.sav,visitNo,Visit number,categorical,False,str,0.0,1,1,,
+visit1,Level05,Level05.sav,Level,Level,categorical,False,str,0.0,1,05,,
+visit1,Level05,Level05.sav,b5pt1q1,Serial no.of plot,categorical,False,str,0.0,24,01 | 98 | 99 | 02 | 03,,
+visit1,Level05,Level05.sav,b5pt1q3,Type of land code,categorical,False,str,0.0,11,02 | 10 |  | 09 | 04,,
+visit1,Level05,Level05.sav,b5pt1q4,Land owned - area (acres 0.00),numeric,False,float64,0.03,1844,0.8 | 0.04 | 0.84 | 0.6 | 0.22,0.0,280.0
+visit1,Level05,Level05.sav,b5pt1q5,Land owned - value(Rs.),numeric,False,float64,0.03,16971,700000.0 | 85000.0 | 785000.0 | 40000.0 | 150000.0,1.0,1146000000.0
+visit1,Level05,Level05.sav,b5pt1q6,female members of the household have any share in the ownership,categorical,False,float64,34.61,2,2.0 | 1.0,1.0,2.0
+visit1,Level05,Level05.sav,b5pt1q7,area owned by female member  (acres 0.00),numeric,False,float64,86.28,735,0.5 | 0.29 | 0.06 | 0.85 | 0.12,0.0,64.03
+visit1,Level05,Level05.sav,NSC,NSC,categorical,False,float64,0.0,5,2.0 | 1.0 | 16.0 | 4.0 | 7.0,1.0,16.0
+visit1,Level05,Level05.sav,MLT,Multiplier,numeric,False,float64,0.0,13669,31000.0 | 241800.0 | 434000.0 | 14450.0 | 121380.0,0.0,12874050.0
+visit1,Level06,Level06.sav,HHID,Common Primary Key for household identification,identifier,False,str,0.0,31206,533572021 | 533121021 | 533123011 | 533124011 | 533114011,,
+visit1,Level06,Level06.sav,SchID,Schedule ID,identifier,False,str,0.0,1,771,,
+visit1,Level06,Level06.sav,FSU_Slno,FSU Serial No.,categorical,False,str,0.0,4204,53357 | 53312 | 53311 | 53314 | 53303,,
+visit1,Level06,Level06.sav,Round,Round,categorical,False,str,0.0,1,77,,
+visit1,Level06,Level06.sav,Schedule,Schedule,categorical,False,str,0.0,1,182,,
+visit1,Level06,Level06.sav,Sample,Sample,categorical,False,str,0.0,2,1 | ,,
+visit1,Level06,Level06.sav,Sector,Sector,categorical,False,str,0.0,2,1 | 2,,
+visit1,Level06,Level06.sav,NSS_Region,NSS-Region,categorical,False,str,0.0,88,012 | 011 | 021 | 022 | 031,,
+visit1,Level06,Level06.sav,State,State,categorical,False,str,0.0,36,01 | 02 | 03 | 04 | 05,,
+visit1,Level06,Level06.sav,State_District,State_District,categorical,False,str,0.0,680,0118 | 0117 | 0119 | 0120 | 0122,,
+visit1,Level06,Level06.sav,District,District,categorical,False,str,0.0,71,18 | 17 | 19 | 20 | 22,,
+visit1,Level06,Level06.sav,Stratum,Stratum,categorical,False,str,0.0,79,18 | 17 | 19 | 20 | 22,,
+visit1,Level06,Level06.sav,SubStratumNo,Sub-Stratum,categorical,False,str,0.0,47,31 | 11 | 21 | 32 | 33,,
+visit1,Level06,Level06.sav,SubRound,Sub-Round,categorical,False,str,0.0,2,1 | 2,,
+visit1,Level06,Level06.sav,FODSubRegion,FOD Sub-Region,categorical,False,str,0.0,169,0111 | 0110 | 0212 | 0213 | 0210,,
+visit1,Level06,Level06.sav,SSS,Second-stage-stratum no.,categorical,False,str,0.0,6,2 | 1 | 3 | 4 | 6,,
+visit1,Level06,Level06.sav,hh_no,Sample hhld. No.,categorical,False,str,0.0,12,02 | 01 | 03 | 04 | 05,,
+visit1,Level06,Level06.sav,visitNo,Visit number,categorical,False,str,0.0,1,1,,
+visit1,Level06,Level06.sav,Level,Level,categorical,False,str,0.0,1,06,,
+visit1,Level06,Level06.sav,b5pt2q1,Serial no.of plot,categorical,False,str,0.0,12,97 | 99 | 01 | 98 | 02,,
+visit1,Level06,Level06.sav,b5pt2q3,Type of land code,categorical,False,str,0.0,6, | 09 | 10 | 03 | 01,,
+visit1,Level06,Level06.sav,b5pt2q4,Land owned - area (acres 0.00),numeric,False,float64,0.04,568,0.03 | 0.01 | 0.04 | 0.07 | 0.75,0.0,100.0
+visit1,Level06,Level06.sav,b5pt2q5,Land owned - value(Rs.),numeric,False,float64,0.09,4854,3500000.0 | 2000000.0 | 2418160.0 | 1050000.0 | 120850.0,0.0,388773000.0
+visit1,Level06,Level06.sav,b5pt2q6,female members of the household have any share in the ownership,categorical,False,float64,47.23,2,2.0 | 1.0,1.0,2.0
+visit1,Level06,Level06.sav,b5pt2q7,area owned by female member  (acres 0.00),numeric,False,float64,80.11,203,0.01 | 0.03 | 0.2 | 0.25 | 0.06,0.0,15.04
+visit1,Level06,Level06.sav,NSC,NSC,categorical,False,float64,0.0,3,2.0 | 1.0 | 7.0,1.0,7.0
+visit1,Level06,Level06.sav,MLT,Multiplier,numeric,False,float64,0.0,7801,20250.0 | 111150.0 | 222300.0 | 34200.0 | 154700.0,243.0,5019600.0
+visit1,Level07,Level07.sav,HHID,Common Primary Key for household identification,identifier,False,str,0.0,97572,533352011 | 533353011 | 533353021 | 533353031 | 533353041,,
+visit1,Level07,Level07.sav,SchID,Schedule ID,identifier,False,str,0.0,1,771,,
+visit1,Level07,Level07.sav,FSU_Slno,FSU Serial No.,categorical,False,str,0.0,9722,53335 | 53337 | 53339 | 53332 | 53331,,
+visit1,Level07,Level07.sav,Round,Round,categorical,False,str,0.0,1,77,,
+visit1,Level07,Level07.sav,Schedule,Schedule,categorical,False,str,0.0,1,182,,
+visit1,Level07,Level07.sav,Sample,Sample,categorical,False,str,0.0,2,1 | ,,
+visit1,Level07,Level07.sav,Sector,Sector,categorical,False,str,0.0,2,1 | 2,,
+visit1,Level07,Level07.sav,NSS_Region,NSS-Region,categorical,False,str,0.0,88,012 | 011 | 013 | 014 | 022,,
+visit1,Level07,Level07.sav,State,State,categorical,False,str,0.0,36,01 | 02 | 03 | 04 | 05,,
+visit1,Level07,Level07.sav,State_District,State_District,categorical,False,str,0.0,682,0105 | 0106 | 0107 | 0116 | 0117,,
+visit1,Level07,Level07.sav,District,District,categorical,False,str,0.0,71,05 | 06 | 07 | 16 | 17,,
+visit1,Level07,Level07.sav,Stratum,Stratum,categorical,False,str,0.0,80,05 | 06 | 07 | 16 | 17,,
+visit1,Level07,Level07.sav,SubStratumNo,Sub-Stratum,categorical,False,str,0.0,51,31 | 32 | 21 | 11 | 33,,
+visit1,Level07,Level07.sav,SubRound,Sub-Round,categorical,False,str,0.0,2,1 | 2,,
+visit1,Level07,Level07.sav,FODSubRegion,FOD Sub-Region,categorical,False,str,0.0,169,0110 | 0111 | 0122 | 0120 | 0121,,
+visit1,Level07,Level07.sav,SSS,Second-stage-stratum no.,categorical,False,str,0.0,6,2 | 3 | 5 | 6 | 4,,
+visit1,Level07,Level07.sav,hh_no,Sample hhld. No.,categorical,False,str,0.0,12,01 | 02 | 03 | 04 | 05,,
+visit1,Level07,Level07.sav,visitNo,Visit number,categorical,False,str,0.0,1,1,,
+visit1,Level07,Level07.sav,Level,Level,categorical,False,str,0.0,1,07,,
+visit1,Level07,Level07.sav,b6q3,Serial no.,categorical,False,str,0.0,10,01 | 04 | 10 | 05 | 03,,
+visit1,Level07,Level07.sav,b6q4,Owned-Area in sq. m (0.00),numeric,False,float64,45.95,12207,62.14 | 16.55 | 75.87 | 18.15 | 88.52,0.0,696725.0
+visit1,Level07,Level07.sav,b6q5,Owned-Value (Rs. in whole no.),numeric,False,float64,0.0,9783,415000.0 | 24000.0 | 439000.0 | 425000.0 | 18500.0,1.0,750000000.0
+visit1,Level07,Level07.sav,NSC,NSC,categorical,False,float64,0.0,5,2.0 | 1.0 | 16.0 | 4.0 | 7.0,1.0,16.0
+visit1,Level07,Level07.sav,MLT,Multiplier,numeric,False,float64,0.0,16044,31000.0 | 241800.0 | 434000.0 | 14450.0 | 121380.0,0.0,12874050.0
+visit1,Level08,Level08.sav,HHID,Common Primary Key for household identification,identifier,False,str,0.0,42133,533352011 | 533353011 | 533353021 | 533353031 | 533353041,,
+visit1,Level08,Level08.sav,SchID,Schedule ID,identifier,False,str,0.0,1,771,,
+visit1,Level08,Level08.sav,FSU_Slno,FSU Serial No.,categorical,False,str,0.0,7197,53335 | 53337 | 53339 | 53332 | 53331,,
+visit1,Level08,Level08.sav,Round,Round,categorical,False,str,0.0,1,77,,
+visit1,Level08,Level08.sav,Schedule,Schedule,categorical,False,str,0.0,1,182,,
+visit1,Level08,Level08.sav,Sample,Sample,categorical,False,str,0.0,2,1 | ,,
+visit1,Level08,Level08.sav,Sector,Sector,categorical,False,str,0.0,2,1 | 2,,
+visit1,Level08,Level08.sav,NSS_Region,NSS-Region,categorical,False,str,0.0,88,012 | 011 | 013 | 014 | 022,,
+visit1,Level08,Level08.sav,State,State,categorical,False,str,0.0,36,01 | 02 | 03 | 04 | 05,,
+visit1,Level08,Level08.sav,State_District,State_District,categorical,False,str,0.0,675,0105 | 0106 | 0107 | 0116 | 0117,,
+visit1,Level08,Level08.sav,District,District,categorical,False,str,0.0,71,05 | 06 | 07 | 16 | 17,,
+visit1,Level08,Level08.sav,Stratum,Stratum,categorical,False,str,0.0,80,05 | 06 | 07 | 16 | 17,,
+visit1,Level08,Level08.sav,SubStratumNo,Sub-Stratum,categorical,False,str,0.0,48,31 | 32 | 21 | 11 | 33,,
+visit1,Level08,Level08.sav,SubRound,Sub-Round,categorical,False,str,0.0,2,1 | 2,,
+visit1,Level08,Level08.sav,FODSubRegion,FOD Sub-Region,categorical,False,str,0.0,169,0110 | 0111 | 0120 | 0122 | 0121,,
+visit1,Level08,Level08.sav,SSS,Second-stage-stratum no.,categorical,False,str,0.0,6,2 | 3 | 5 | 6 | 4,,
+visit1,Level08,Level08.sav,hh_no,Sample hhld. No.,categorical,False,str,0.0,12,01 | 02 | 03 | 04 | 05,,
+visit1,Level08,Level08.sav,visitNo,Visit number,categorical,False,str,0.0,1,1,,
+visit1,Level08,Level08.sav,Level,Level,categorical,False,str,0.0,1,08,,
+visit1,Level08,Level08.sav,b7q2,Serial no.,categorical,False,str,0.0,17,09 | 10 | 13 | 14 | 15,,
+visit1,Level08,Level08.sav,b7q3,Owned-No.,numeric,False,float64,0.0,138,2.0 | 1.0 | 3.0 | 4.0 | 10.0,1.0,10002.0
+visit1,Level08,Level08.sav,b7q4,Owned-Value (Rs.),numeric,False,float64,0.0,3883,35000.0 | 15500.0 | 50500.0 | 11500.0 | 850.0,1.0,12650000.0
+visit1,Level08,Level08.sav,NSC,NSC,categorical,False,float64,0.0,5,2.0 | 1.0 | 16.0 | 4.0 | 7.0,1.0,16.0
+visit1,Level08,Level08.sav,MLT,Multiplier,numeric,False,float64,0.0,10957,31000.0 | 241800.0 | 434000.0 | 14450.0 | 121380.0,0.0,6670800.0
+visit1,Level09,Level09.sav,HHID,Common Primary Key for household identification,identifier,False,str,0.0,79589,533353031 | 533393021 | 533313041 | 533314021 | 533315011,,
+visit1,Level09,Level09.sav,SchID,Schedule ID,identifier,False,str,0.0,1,771,,
+visit1,Level09,Level09.sav,FSU_Slno,FSU Serial No.,categorical,False,str,0.0,9661,53335 | 53339 | 53331 | 53330 | 53336,,
+visit1,Level09,Level09.sav,Round,Round,categorical,False,str,0.0,1,77,,
+visit1,Level09,Level09.sav,Schedule,Schedule,categorical,False,str,0.0,1,182,,
+visit1,Level09,Level09.sav,Sample,Sample,categorical,False,str,0.0,2,1 | ,,
+visit1,Level09,Level09.sav,Sector,Sector,categorical,False,str,0.0,2,1 | 2,,
+visit1,Level09,Level09.sav,NSS_Region,NSS-Region,categorical,False,str,0.0,88,012 | 011 | 013 | 014 | 022,,
+visit1,Level09,Level09.sav,State,State,categorical,False,str,0.0,36,01 | 02 | 03 | 04 | 05,,
+visit1,Level09,Level09.sav,State_District,State_District,categorical,False,str,0.0,682,0105 | 0106 | 0107 | 0116 | 0117,,
+visit1,Level09,Level09.sav,District,District,categorical,False,str,0.0,71,05 | 06 | 07 | 16 | 17,,
+visit1,Level09,Level09.sav,Stratum,Stratum,categorical,False,str,0.0,80,05 | 06 | 07 | 16 | 17,,
+visit1,Level09,Level09.sav,SubStratumNo,Sub-Stratum,categorical,False,str,0.0,51,31 | 11 | 21 | 32 | 33,,
+visit1,Level09,Level09.sav,SubRound,Sub-Round,categorical,False,str,0.0,2,1 | 2,,
+visit1,Level09,Level09.sav,FODSubRegion,FOD Sub-Region,categorical,False,str,0.0,169,0110 | 0111 | 0120 | 0122 | 0121,,
+visit1,Level09,Level09.sav,SSS,Second-stage-stratum no.,categorical,False,str,0.0,6,3 | 4 | 5 | 6 | 1,,
+visit1,Level09,Level09.sav,hh_no,Sample hhld. No.,categorical,False,str,0.0,12,03 | 02 | 04 | 01 | 05,,
+visit1,Level09,Level09.sav,visitNo,Visit number,categorical,False,str,0.0,1,1,,
+visit1,Level09,Level09.sav,Level,Level,categorical,False,str,0.0,1,09,,
+visit1,Level09,Level09.sav,b8q2,Serial no.,categorical,False,str,0.0,8,2 | 8 | 3 | 6 | 5,,
+visit1,Level09,Level09.sav,b8q3,Owned-No.,categorical,False,float64,0.0,19,1.0 | 3.0 | 4.0 | 2.0 | 5.0,1.0,44.0
+visit1,Level09,Level09.sav,b8q4,Owned-Value (Rs.),numeric,False,float64,0.0,6259,25000.0 | 20000.0 | 30000.0 | 400000.0 | 102000.0,1.0,61000000.0
+visit1,Level09,Level09.sav,b8q5,Main use of the equipment owned,categorical,False,str,0.0,4,3 |  | 1 | 2,,
+visit1,Level09,Level09.sav,NSC,NSC,categorical,False,float64,0.0,5,2.0 | 1.0 | 16.0 | 4.0 | 7.0,1.0,16.0
+visit1,Level09,Level09.sav,MLT,Multiplier,numeric,False,float64,0.0,15448,241800.0 | 881600.0 | 62292.0 | 249167.0 | 28750.0,150.0,9519650.0
+visit1,Level10,Level10.sav,HHID,Common Primary Key for household identification,identifier,False,str,0.0,52695,533352011 | 533353011 | 533353021 | 533353031 | 533353041,,
+visit1,Level10,Level10.sav,SchID,Schedule ID,identifier,False,str,0.0,1,771,,
+visit1,Level10,Level10.sav,FSU_Slno,FSU Serial No.,categorical,False,str,0.0,7047,53335 | 53337 | 53339 | 53332 | 53331,,
+visit1,Level10,Level10.sav,Round,Round,categorical,False,str,0.0,1,77,,
+visit1,Level10,Level10.sav,Schedule,Schedule,categorical,False,str,0.0,1,182,,
+visit1,Level10,Level10.sav,Sample,Sample,categorical,False,str,0.0,2,1 | ,,
+visit1,Level10,Level10.sav,Sector,Sector,categorical,False,str,0.0,2,1 | 2,,
+visit1,Level10,Level10.sav,NSS_Region,NSS-Region,categorical,False,str,0.0,88,012 | 011 | 013 | 014 | 022,,
+visit1,Level10,Level10.sav,State,State,categorical,False,str,0.0,36,01 | 02 | 03 | 04 | 05,,
+visit1,Level10,Level10.sav,State_District,State_District,categorical,False,str,0.0,675,0105 | 0106 | 0107 | 0116 | 0117,,
+visit1,Level10,Level10.sav,District,District,categorical,False,str,0.0,71,05 | 06 | 07 | 16 | 17,,
+visit1,Level10,Level10.sav,Stratum,Stratum,categorical,False,str,0.0,79,05 | 06 | 07 | 16 | 17,,
+visit1,Level10,Level10.sav,SubStratumNo,Sub-Stratum,categorical,False,str,0.0,49,31 | 32 | 21 | 11 | 33,,
+visit1,Level10,Level10.sav,SubRound,Sub-Round,categorical,False,str,0.0,2,1 | 2,,
+visit1,Level10,Level10.sav,FODSubRegion,FOD Sub-Region,categorical,False,str,0.0,169,0110 | 0111 | 0122 | 0120 | 0121,,
+visit1,Level10,Level10.sav,SSS,Second-stage-stratum no.,categorical,False,str,0.0,6,2 | 3 | 5 | 6 | 4,,
+visit1,Level10,Level10.sav,hh_no,Sample hhld. No.,categorical,False,str,0.0,12,01 | 02 | 03 | 04 | 05,,
+visit1,Level10,Level10.sav,visitNo,Visit number,categorical,False,str,0.0,1,1,,
+visit1,Level10,Level10.sav,Level,Level,categorical,False,str,0.0,1,10,,
+visit1,Level10,Level10.sav,b9q2,Serial no.,categorical,False,str,0.0,13,05 | 13 | 11 | 12 | 01,,
+visit1,Level10,Level10.sav,b9q3,Owned-No.,categorical,False,str,0.0,228,6 | 4 | 5 | 3 | 8,,
+visit1,Level10,Level10.sav,b9q4,Owned-Value (Rs.),numeric,False,float64,0.0,4056,1150.0 | 900.0 | 650.0 | 1000.0 | 400.0,20.0,3104350.0
+visit1,Level10,Level10.sav,NSC,NSC,categorical,False,float64,0.0,4,2.0 | 1.0 | 16.0 | 4.0,1.0,16.0
+visit1,Level10,Level10.sav,MLT,Multiplier,numeric,False,float64,0.0,11765,31000.0 | 241800.0 | 434000.0 | 14450.0 | 121380.0,0.0,12874050.0
+visit1,Level11,Level11.sav,HHID,Common Primary Key for household identification,identifier,False,str,0.0,17933,533373021 | 533301011 | 533365041 | 533341011 | 533384011,,
+visit1,Level11,Level11.sav,SchID,Schedule ID,identifier,False,str,0.0,1,771,,
+visit1,Level11,Level11.sav,FSU_Slno,FSU Serial No.,categorical,False,str,0.0,5909,53337 | 53330 | 53336 | 53334 | 53338,,
+visit1,Level11,Level11.sav,Round,Round,categorical,False,str,0.0,1,77,,
+visit1,Level11,Level11.sav,Schedule,Schedule,categorical,False,str,0.0,1,182,,
+visit1,Level11,Level11.sav,Sample,Sample,categorical,False,str,0.0,2,1 | ,,
+visit1,Level11,Level11.sav,Sector,Sector,categorical,False,str,0.0,2,1 | 2,,
+visit1,Level11,Level11.sav,NSS_Region,NSS-Region,categorical,False,str,0.0,88,012 | 011 | 013 | 014 | 022,,
+visit1,Level11,Level11.sav,State,State,categorical,False,str,0.0,36,01 | 02 | 03 | 04 | 05,,
+visit1,Level11,Level11.sav,State_District,State_District,categorical,False,str,0.0,678,0105 | 0107 | 0116 | 0117 | 0118,,
+visit1,Level11,Level11.sav,District,District,categorical,False,str,0.0,71,05 | 07 | 16 | 17 | 18,,
+visit1,Level11,Level11.sav,Stratum,Stratum,categorical,False,str,0.0,80,05 | 07 | 16 | 17 | 18,,
+visit1,Level11,Level11.sav,SubStratumNo,Sub-Stratum,categorical,False,str,0.0,51,32 | 11 | 31 | 21 | 33,,
+visit1,Level11,Level11.sav,SubRound,Sub-Round,categorical,False,str,0.0,2,1 | 2,,
+visit1,Level11,Level11.sav,FODSubRegion,FOD Sub-Region,categorical,False,str,0.0,169,0110 | 0111 | 0120 | 0122 | 0121,,
+visit1,Level11,Level11.sav,SSS,Second-stage-stratum no.,categorical,False,str,0.0,6,3 | 1 | 5 | 4 | 2,,
+visit1,Level11,Level11.sav,hh_no,Sample hhld. No.,categorical,False,str,0.0,12,02 | 01 | 04 | 03 | 05,,
+visit1,Level11,Level11.sav,visitNo,Visit number,categorical,False,str,0.0,1,1,,
+visit1,Level11,Level11.sav,Level,Level,categorical,False,str,0.0,1,11,,
+visit1,Level11,Level11.sav,b10q2,Serial no.,categorical,False,str,0.0,20,10 | 15 | 18 | 20 | 09,,
+visit1,Level11,Level11.sav,b10q3,Value (Rs.),numeric,False,float64,0.0,3132,15000.0 | 30000.0 | 45000.0 | 2500.0 | 14500.0,1.0,60275000.0
+visit1,Level11,Level11.sav,NSC,NSC,categorical,False,float64,0.0,5,2.0 | 1.0 | 16.0 | 4.0 | 7.0,1.0,16.0
+visit1,Level11,Level11.sav,MLT,Multiplier,numeric,False,float64,0.0,7085,121380.0 | 9700.0 | 104650.0 | 9500.0 | 54500.0,250.0,5307075.0
+visit1,Level12,Level12.sav,HHID,Common Primary Key for household identification,identifier,False,str,0.0,115943,533352011 | 533353011 | 533353021 | 533353031 | 533353041,,
+visit1,Level12,Level12.sav,SchID,Schedule ID,identifier,False,str,0.0,1,771,,
+visit1,Level12,Level12.sav,FSU_Slno,FSU Serial No.,categorical,False,str,0.0,9867,53335 | 53337 | 53339 | 53332 | 53331,,
+visit1,Level12,Level12.sav,Round,Round,categorical,False,str,0.0,1,77,,
+visit1,Level12,Level12.sav,Schedule,Schedule,categorical,False,str,0.0,1,182,,
+visit1,Level12,Level12.sav,Sample,Sample,categorical,False,str,0.0,2,1 | ,,
+visit1,Level12,Level12.sav,Sector,Sector,categorical,False,str,0.0,2,1 | 2,,
+visit1,Level12,Level12.sav,NSS_Region,NSS-Region,categorical,False,str,0.0,88,012 | 011 | 013 | 014 | 022,,
+visit1,Level12,Level12.sav,State,State,categorical,False,str,0.0,36,01 | 02 | 03 | 04 | 05,,
+visit1,Level12,Level12.sav,State_District,State_District,categorical,False,str,0.0,682,0105 | 0106 | 0107 | 0116 | 0117,,
+visit1,Level12,Level12.sav,District,District,categorical,False,str,0.0,71,05 | 06 | 07 | 16 | 17,,
+visit1,Level12,Level12.sav,Stratum,Stratum,categorical,False,str,0.0,80,05 | 06 | 07 | 16 | 17,,
+visit1,Level12,Level12.sav,SubStratumNo,Sub-Stratum,categorical,False,str,0.0,51,31 | 32 | 21 | 11 | 33,,
+visit1,Level12,Level12.sav,SubRound,Sub-Round,categorical,False,str,0.0,2,1 | 2,,
+visit1,Level12,Level12.sav,FODSubRegion,FOD Sub-Region,categorical,False,str,0.0,169,0110 | 0111 | 0122 | 0120 | 0121,,
+visit1,Level12,Level12.sav,SSS,Second-stage-stratum no.,categorical,False,str,0.0,6,2 | 3 | 5 | 6 | 4,,
+visit1,Level12,Level12.sav,hh_no,Sample hhld. No.,categorical,False,str,0.0,12,01 | 02 | 03 | 04 | 05,,
+visit1,Level12,Level12.sav,visitNo,Visit number,categorical,False,str,0.0,1,1,,
+visit1,Level12,Level12.sav,Level,Level,categorical,False,str,0.0,1,12,,
+visit1,Level12,Level12.sav,b11aq1,Serial no.,categorical,False,str,0.0,20,01 | 03 | 19 | 20 | 13,,
+visit1,Level12,Level12.sav,b11aq3,Value (Rs.) as on date of survey,numeric,False,float64,46.59,10707,7500.0 | 4350.0 | 5000.0 | 13500.0 | 1500.0,0.0,96000000.0
+visit1,Level12,Level12.sav,b11aq4,Value (Rs.) - Acquisition,numeric,False,float64,74.64,8954,0.0 | 2000.0 | 5000.0 | 30000.0 | 15000.0,0.0,1650000000.0
+visit1,Level12,Level12.sav,b11aq5,Value (Rs.) - Disposal,numeric,False,float64,76.77,5950,1000.0 | 1500.0 | 0.0 | 6000.0 | 30000.0,0.0,1650000000.0
+visit1,Level12,Level12.sav,b11aq6,Value (Rs.) (Col.3+ Col.5 - Col.4),numeric,False,float64,23.19,26573,5350.0 | 1500.0 | 15000.0 | 1250.0 | 2500.0,0.0,253138000.0
+visit1,Level12,Level12.sav,NSC,NSC,categorical,False,float64,0.0,5,2.0 | 1.0 | 16.0 | 4.0 | 7.0,1.0,16.0
+visit1,Level12,Level12.sav,MLT,Multiplier,numeric,False,float64,0.0,16798,31000.0 | 241800.0 | 434000.0 | 14450.0 | 121380.0,0.0,12874050.0
+visit1,Level14,Level14.sav,HHID,Common Primary Key for household identification,identifier,False,str,0.0,72938,533352011 | 533355011 | 533355021 | 533372011 | 533374011,,
+visit1,Level14,Level14.sav,SchID,Schedule ID,identifier,False,str,0.0,1,771,,
+visit1,Level14,Level14.sav,FSU_Slno,FSU Serial No.,categorical,False,str,0.0,9742,53335 | 53337 | 53339 | 53332 | 53331,,
+visit1,Level14,Level14.sav,Round,Round,categorical,False,str,0.0,1,77,,
+visit1,Level14,Level14.sav,Schedule,Schedule,categorical,False,str,0.0,1,182,,
+visit1,Level14,Level14.sav,Sample,Sample,categorical,False,str,0.0,2,1 | ,,
+visit1,Level14,Level14.sav,Sector,Sector,categorical,False,str,0.0,2,1 | 2,,
+visit1,Level14,Level14.sav,NSS_Region,NSS-Region,categorical,False,str,0.0,88,012 | 011 | 013 | 014 | 022,,
+visit1,Level14,Level14.sav,State,State,categorical,False,str,0.0,36,01 | 02 | 03 | 04 | 05,,
+visit1,Level14,Level14.sav,State_District,State_District,categorical,False,str,0.0,681,0105 | 0106 | 0107 | 0116 | 0117,,
+visit1,Level14,Level14.sav,District,District,categorical,False,str,0.0,71,05 | 06 | 07 | 16 | 17,,
+visit1,Level14,Level14.sav,Stratum,Stratum,categorical,False,str,0.0,80,05 | 06 | 07 | 16 | 17,,
+visit1,Level14,Level14.sav,SubStratumNo,Sub-Stratum,categorical,False,str,0.0,51,31 | 32 | 21 | 11 | 33,,
+visit1,Level14,Level14.sav,SubRound,Sub-Round,categorical,False,str,0.0,2,1 | 2,,
+visit1,Level14,Level14.sav,FODSubRegion,FOD Sub-Region,categorical,False,str,0.0,169,0110 | 0111 | 0122 | 0120 | 0121,,
+visit1,Level14,Level14.sav,SSS,Second-stage-stratum no.,categorical,False,str,0.0,6,2 | 5 | 4 | 1 | 3,,
+visit1,Level14,Level14.sav,hh_no,Sample hhld. No.,categorical,False,str,0.0,11,01 | 02 | 03 | 04 | 05,,
+visit1,Level14,Level14.sav,visitNo,Visit number,categorical,False,str,0.0,1,1,,
+visit1,Level14,Level14.sav,Level,Level,categorical,False,str,0.0,1,14,,
+visit1,Level14,Level14.sav,b12q1,Serial no.,categorical,False,str,0.0,31,51 | 99 | 01 | 52 | 02,,
+visit1,Level14,Level14.sav,b12q2,year of borrowing,numeric,False,float64,40.76,34,2019.0 | 2018.0 | 2016.0 | 2014.0 | 2012.0,1983.0,2019.0
+visit1,Level14,Level14.sav,b12q3,whether loan remained unpaid on 30.6.2018,categorical,False,float64,40.75,2,2.0 | 1.0,1.0,2.0
+visit1,Level14,Level14.sav,b12q4,amount borrowed originally (Rs.),numeric,False,float64,0.0,2384,4000.0 | 5000.0 | 3500.0 | 80000.0 | 100000.0,0.0,70000000.0
+visit1,Level14,Level14.sav,b12q5,credit agency,categorical,False,str,0.0,21,18 |  | 01 | 02 | 09,,
+visit1,Level14,Level14.sav,b12q6,scheme of lending,categorical,False,str,0.0,10, | 7 | 6 | 8 | 9,,
+visit1,Level14,Level14.sav,b12q7,tenure of loan,categorical,False,str,0.0,4,1 |  | 3 | 2,,
+visit1,Level14,Level14.sav,b12q8,nature of interest,categorical,False,str,0.0,4, | 2 | 3 | 1,,
+visit1,Level14,Level14.sav,b12q9,annual rate of interest (0.00),numeric,False,float64,40.75,1663,0.0 | 4.0 | 8.0 | 13.0 | 7.0,0.0,331.8
+visit1,Level14,Level14.sav,b12q10,purpose of loan,categorical,False,str,0.0,13,12 |  | 10 | 11 | 02,,
+visit1,Level14,Level14.sav,b12q11,whether the loan is secured,categorical,False,str,0.0,3,2 |  | 1,,
+visit1,Level14,Level14.sav,b12q12,amount (Rs.) repaid (including interest) during 01.07.2018 to date of survey,numeric,False,float64,6.89,14511,0.0 | 5000.0 | 47000.0 | 117000.0 | 54000.0,0.0,24000000.0
+visit1,Level14,Level14.sav,b12q13,amount (Rs.) written off (including interest) during 01.07.2018 to date of survey,numeric,False,float64,24.76,469,0.0 | 4000.0 | 1500.0 | 3000.0 | 4500.0,0.0,11076744.0
+visit1,Level14,Level14.sav,b12q14,amount (Rs.) outstanding (including interest) as on date of survey,numeric,False,float64,0.73,29328,4000.0 | 5000.0 | 3500.0 | 80000.0 | 117000.0,0.0,57600000.0
+visit1,Level14,Level14.sav,b12q15,amount (Rs.) outstanding (including interest) as on 30.06.2018,numeric,False,float64,22.85,22732,0.0 | 5000.0 | 3500.0 | 80000.0 | 117000.0,0.0,67200000.0
+visit1,Level14,Level14.sav,NSC,NSC,categorical,False,float64,0.0,5,2.0 | 1.0 | 16.0 | 4.0 | 7.0,1.0,16.0
+visit1,Level14,Level14.sav,MLT,Multiplier,numeric,False,float64,0.0,11344,31000.0 | 14450.0 | 58000.0 | 8400.0 | 16800.0,0.0,4985850.0
+visit1,Level16,Level16.sav,HHID,Common Primary Key for household identification,identifier,False,str,0.0,21123,533353051 | 533301011 | 533301021 | 533301031 | 533303021,,
+visit1,Level16,Level16.sav,SchID,Schedule ID,identifier,False,str,0.0,1,771,,
+visit1,Level16,Level16.sav,FSU_Slno,FSU Serial No.,categorical,False,str,0.0,4929,53335 | 53330 | 53336 | 53334 | 53353,,
+visit1,Level16,Level16.sav,Round,Round,categorical,False,str,0.0,1,77,,
+visit1,Level16,Level16.sav,Schedule,Schedule,categorical,False,str,0.0,1,182,,
+visit1,Level16,Level16.sav,Sample,Sample,categorical,False,str,0.0,2,1 | ,,
+visit1,Level16,Level16.sav,Sector,Sector,categorical,False,str,0.0,2,1 | 2,,
+visit1,Level16,Level16.sav,NSS_Region,NSS-Region,categorical,False,str,0.0,87,012 | 011 | 013 | 014 | 022,,
+visit1,Level16,Level16.sav,State,State,categorical,False,str,0.0,36,01 | 02 | 03 | 05 | 06,,
+visit1,Level16,Level16.sav,State_District,State_District,categorical,False,str,0.0,645,0105 | 0107 | 0116 | 0117 | 0118,,
+visit1,Level16,Level16.sav,District,District,categorical,False,str,0.0,71,05 | 07 | 16 | 17 | 18,,
+visit1,Level16,Level16.sav,Stratum,Stratum,categorical,False,str,0.0,80,05 | 07 | 16 | 17 | 18,,
+visit1,Level16,Level16.sav,SubStratumNo,Sub-Stratum,categorical,False,str,0.0,48,31 | 11 | 21 | 32 | 33,,
+visit1,Level16,Level16.sav,SubRound,Sub-Round,categorical,False,str,0.0,2,1 | 2,,
+visit1,Level16,Level16.sav,FODSubRegion,FOD Sub-Region,categorical,False,str,0.0,168,0110 | 0111 | 0122 | 0120 | 0121,,
+visit1,Level16,Level16.sav,SSS,Second-stage-stratum no.,categorical,False,str,0.0,6,3 | 1 | 6 | 2 | 4,,
+visit1,Level16,Level16.sav,hh_no,Sample hhld. No.,categorical,False,str,0.0,12,05 | 01 | 02 | 03 | 04,,
+visit1,Level16,Level16.sav,visitNo,Visit number,categorical,False,str,0.0,1,1,,
+visit1,Level16,Level16.sav,Level,Level,categorical,False,str,0.0,1,16,,
+visit1,Level16,Level16.sav,b14q2,Serial no.,categorical,False,str,0.0,23,11 | 97 | 19 | 98 | 02,,
+visit1,Level16,Level16.sav,b14q3,Floor area in Sq. mt.(0.00) urban only,numeric,False,float64,99.03,269,93.0 | 88.0 | 120.0 | 55.74 | 40.0,0.0,72000.0
+visit1,Level16,Level16.sav,b14q4,Expenditure - Purchase (Rs.),numeric,False,float64,53.54,902,450.0 | 3000.0 | 140.0 | 210.0 | 350000.0,0.0,18000000.0
+visit1,Level16,Level16.sav,b14q5,Expenditure - Addition (Rs.),numeric,False,float64,78.94,354,500.0 | 145000.0 | 90000.0 | 600.0 | 100.0,0.0,3200000.0
+visit1,Level16,Level16.sav,b14q6,Expenditure - Major repair (Rs.),numeric,False,float64,32.18,1159,150.0 | 10500.0 | 45.0 | 200.0 | 100.0,0.0,2500000.0
+visit1,Level16,Level16.sav,b14q7,Expenditure - Improvement (Rs.),numeric,False,float64,82.83,239,15000.0 | 200.0 | 3000.0 | 5300.0 | 2500.0,0.0,2000000.0
+visit1,Level16,Level16.sav,b14q8,Expenditure - Total (Rs.),numeric,False,float64,1.96,2215,600.0 | 3000.0 | 10500.0 | 640.0 | 11140.0,0.0,18000000.0
+visit1,Level16,Level16.sav,NSC,NSC,categorical,False,float64,0.0,5,2.0 | 1.0 | 16.0 | 4.0 | 7.0,1.0,16.0
+visit1,Level16,Level16.sav,MLT,Multiplier,numeric,False,float64,0.0,7172,241800.0 | 9700.0 | 11086.0 | 32200.0 | 9500.0,150.0,5218150.0
+visit1,Level17,Level17.sav,HHID,Common Primary Key for household identification,identifier,False,str,0.0,21123,533353051 | 533301011 | 533301021 | 533301031 | 533303021,,
+visit1,Level17,Level17.sav,SchID,Schedule ID,identifier,False,str,0.0,1,771,,
+visit1,Level17,Level17.sav,FSU_Slno,FSU Serial No.,categorical,False,str,0.0,4929,53335 | 53330 | 53336 | 53334 | 53353,,
+visit1,Level17,Level17.sav,Round,Round,categorical,False,str,0.0,1,77,,
+visit1,Level17,Level17.sav,Schedule,Schedule,categorical,False,str,0.0,1,182,,
+visit1,Level17,Level17.sav,Sample,Sample,categorical,False,str,0.0,2,1 | ,,
+visit1,Level17,Level17.sav,Sector,Sector,categorical,False,str,0.0,2,1 | 2,,
+visit1,Level17,Level17.sav,NSS_Region,NSS-Region,categorical,False,str,0.0,87,012 | 011 | 013 | 014 | 022,,
+visit1,Level17,Level17.sav,State,State,categorical,False,str,0.0,36,01 | 02 | 03 | 05 | 06,,
+visit1,Level17,Level17.sav,State_District,State_District,categorical,False,str,0.0,645,0105 | 0107 | 0116 | 0117 | 0118,,
+visit1,Level17,Level17.sav,District,District,categorical,False,str,0.0,71,05 | 07 | 16 | 17 | 18,,
+visit1,Level17,Level17.sav,Stratum,Stratum,categorical,False,str,0.0,80,05 | 07 | 16 | 17 | 18,,
+visit1,Level17,Level17.sav,SubStratumNo,Sub-Stratum,categorical,False,str,0.0,48,31 | 11 | 21 | 32 | 33,,
+visit1,Level17,Level17.sav,SubRound,Sub-Round,categorical,False,str,0.0,2,1 | 2,,
+visit1,Level17,Level17.sav,FODSubRegion,FOD Sub-Region,categorical,False,str,0.0,168,0110 | 0111 | 0122 | 0120 | 0121,,
+visit1,Level17,Level17.sav,SSS,Second-stage-stratum no.,categorical,False,str,0.0,6,3 | 1 | 6 | 2 | 4,,
+visit1,Level17,Level17.sav,hh_no,Sample hhld. No.,categorical,False,str,0.0,12,05 | 01 | 02 | 03 | 04,,
+visit1,Level17,Level17.sav,visitNo,Visit number,categorical,False,str,0.0,1,1,,
+visit1,Level17,Level17.sav,Level,Level,categorical,False,str,0.0,1,17,,
+visit1,Level17,Level17.sav,b14q2,Serial no.,categorical,False,str,0.0,23,11 | 97 | 19 | 98 | 02,,
+visit1,Level17,Level17.sav,b14q9,Financed - Institutional (Rs.),numeric,False,float64,84.51,243,400000.0 | 100000.0 | 0.0 | 50000.0 | 300000.0,0.0,10000000.0
+visit1,Level17,Level17.sav,b14q10,Financed - Non-Institutional (Rs.),numeric,False,float64,85.23,105,35000.0 | 100000.0 | 150000.0 | 5000.0 | 0.0,0.0,1000000.0
+visit1,Level17,Level17.sav,b14q11,Value - Sale (Rs.),numeric,False,float64,84.23,295,100000.0 | 3000.0 | 20000.0 | 7000.0 | 5500.0,0.0,12500000.0
+visit1,Level17,Level17.sav,b14q12,Value - Disposal/loss (Rs.),numeric,False,float64,84.69,179,50.0 | 400.0 | 20000.0 | 6000.0 | 4000.0,0.0,4000000.0
+visit1,Level17,Level17.sav,b14q13,Value - Total (Rs.),numeric,False,float64,67.29,406,100000.0 | 3000.0 | 20000.0 | 7000.0 | 5500.0,0.0,12500000.0
+visit1,Level17,Level17.sav,b14q14,net addition (Rs.),numeric,False,float64,0.56,2604,600.0 | 3000.0 | 10500.0 | 640.0 | 11140.0,-10000000.0,18000000.0
+visit1,Level17,Level17.sav,NSC,NSC,categorical,False,float64,0.0,5,2.0 | 1.0 | 16.0 | 4.0 | 7.0,1.0,16.0
+visit1,Level17,Level17.sav,MLT,Multiplier,numeric,False,float64,0.0,7172,241800.0 | 9700.0 | 11086.0 | 32200.0 | 9500.0,150.0,5218150.0

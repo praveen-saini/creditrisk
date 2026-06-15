@@ -317,3 +317,11 @@ def register_view(request):
         request,
         "dashboard/register.html"
     )
+
+@login_required
+def insights_view(request):
+
+    return render(
+        request,
+        "dashboard/insights.html"
+    )
