@@ -44,6 +44,10 @@ INTERIM_VISIT2_DIR = (
 
 PROCESSED_DIR = DATA_DIR / "processed"
 
+HOUSEHOLD_FEATURES_PATH = (
+    PROCESSED_DIR / "household_features.parquet"
+)
+
 # -----------------------------------------------------
 # ANALYTICS OUTPUTS
 # -----------------------------------------------------
@@ -162,6 +166,34 @@ AGGREGATED_VISIT2_DIR = (
     AGGREGATED_DIR / "visit2"
 )
 
+DEBT_FEATURES_PATH = (
+    AGGREGATED_VISIT1_DIR / "debt_features.parquet"
+)
+
+LAND_FEATURES_PATH = (
+    AGGREGATED_VISIT1_DIR / "land_features.parquet"
+)
+
+BUILDING_FEATURES_PATH = (
+    AGGREGATED_VISIT1_DIR / "building_features.parquet"
+)
+
+TRANSPORT_ASSET_FEATURES_PATH = (
+    AGGREGATED_VISIT1_DIR / "transport_asset_features.parquet"
+)
+
+# =====================================================
+# DASHBOARD DATA
+# =====================================================
+
+DASHBOARD_DIR = (
+    DATA_DIR / "dashboard"
+)
+
+STATE_DASHBOARD_PATH = (
+    DASHBOARD_DIR / "state_dashboard.csv"
+)
+
 # =====================================================
 # DIRECTORY CREATION
 # =====================================================
@@ -194,7 +226,9 @@ DIRECTORIES = [
 
     AGGREGATED_DIR,
     AGGREGATED_VISIT1_DIR,
-    AGGREGATED_VISIT2_DIR
+    AGGREGATED_VISIT2_DIR,
+
+    DASHBOARD_DIR,
 
 ]
 
