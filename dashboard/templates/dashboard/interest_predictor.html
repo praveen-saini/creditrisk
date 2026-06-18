@@ -26,6 +26,14 @@
             Random Forest
         </option>
 
+        <option value="neural_network"
+            {% if model_type == "neural_network" %}
+                selected
+            {% endif %}
+        >
+            Neural Network
+        </option>
+
     </select>
 
     <button type="submit">
@@ -73,7 +81,7 @@
         </select>
     </p>
 
-    {% if model_type == "random_forest" %}
+    {% if model_type == "random_forest" or model_type == "neural_network" %}
 
     <p>
         <label>Loan Tenure</label><br>

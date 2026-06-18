@@ -17,6 +17,15 @@ from src.creditrisk.models.rf.rf_predictors import (predict_interest_rate_rf,
     get_loan_tenures
 )
 
+from src.creditrisk.models.nn.nn_predictors import (
+    predict_interest_rate_nn,
+    get_states_nn,
+    get_credit_agencies_nn,
+    get_loan_purposes_nn,
+    get_loan_tenures_nn,
+    get_is_loan_secured_nn
+)
+
 def login_view(request):
 
     if request.user.is_authenticated:
@@ -339,10 +348,19 @@ def interest_predictor_view(request):
         "linear"
     )
 
-    states = get_states()
-    credit_agencies = get_credit_agencies()
-    loan_purposes = get_loan_purposes()
-    loan_tenures = get_loan_tenures()
+    if model_type == "linear":
+
+        states = get_states()
+        credit_agencies = get_credit_agencies()
+        loan_purposes = get_loan_purposes()
+        loan_tenures = []
+
+    else:
+
+        states = get_states_nn()
+        credit_agencies = get_credit_agencies_nn()
+        loan_purposes = get_loan_purposes_nn()
+        loan_tenures = get_loan_tenures_nn()
 
     if request.method == "POST":
 
@@ -360,12 +378,16 @@ def interest_predictor_view(request):
                 loan_purpose
             )
 
-        else:
+        elif model_type == "random_forest":
 
-            loan_tenure = request.POST["loan_tenure"]
+            loan_tenure = request.POST[
+                "loan_tenure"
+            ]
 
             original_loan_amount = float(
-                request.POST["original_loan_amount"]
+                request.POST[
+                    "original_loan_amount"
+                ]
             )
 
             is_loan_secured = request.POST[
@@ -373,6 +395,31 @@ def interest_predictor_view(request):
             ]
 
             prediction = predict_interest_rate_rf(
+                state,
+                credit_agency,
+                loan_purpose,
+                loan_tenure,
+                original_loan_amount,
+                is_loan_secured
+            )
+
+        elif model_type == "neural_network":
+
+            loan_tenure = request.POST[
+                "loan_tenure"
+            ]
+
+            original_loan_amount = float(
+                request.POST[
+                    "original_loan_amount"
+                ]
+            )
+
+            is_loan_secured = request.POST[
+                "is_loan_secured"
+            ]
+
+            prediction = predict_interest_rate_nn(
                 state,
                 credit_agency,
                 loan_purpose,
