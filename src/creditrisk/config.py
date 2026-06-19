@@ -195,6 +195,16 @@ STATE_DASHBOARD_PATH = (
 )
 
 # =====================================================
+# DASHBOARD VISUALS
+# =====================================================
+
+DASHBOARD_VISUALS_DIR = (
+    DATA_DIR
+    / "dashboard"
+    / "visuals"
+)
+
+# =====================================================
 # DIRECTORY CREATION
 # =====================================================
 
@@ -230,6 +240,7 @@ DIRECTORIES = [
 
     DASHBOARD_DIR,
 
+    DASHBOARD_VISUALS_DIR,
 ]
 
 for directory in DIRECTORIES:

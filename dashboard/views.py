@@ -8,6 +8,8 @@ from django.contrib.auth.decorators import login_required
 from django.conf import settings
 from django.contrib.auth.models import User
 
+from django.http import JsonResponse
+from .services.ollama_client import ask_gemma
 
 def login_view(request):
 
@@ -324,4 +326,26 @@ def insights_view(request):
     return render(
         request,
         "dashboard/insights.html"
+    )
+
+@login_required
+def ai_chat_api(request):
+
+    question = request.POST.get(
+        "question",
+        ""
+    )
+
+    answer = ask_gemma(question)
+
+    return JsonResponse({
+        "answer": answer
+    })
+
+@login_required
+def ai_chat_view(request):
+
+    return render(
+        request,
+        "dashboard/ai-chat.html"
     )
