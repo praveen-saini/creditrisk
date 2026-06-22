@@ -1,0 +1,630 @@
+file_name,dataset,visit,label_set,code,meaning
+Level01.sav,Level01,visit1,labels0,01,JAMMU & KASHMIR
+Level01.sav,Level01,visit1,labels0,02,HIMACHAL PRADESH
+Level01.sav,Level01,visit1,labels0,03,PUNJAB
+Level01.sav,Level01,visit1,labels0,04,CHANDIGARH
+Level01.sav,Level01,visit1,labels0,05,UTTARAKHAND
+Level01.sav,Level01,visit1,labels0,06,HARYANA
+Level01.sav,Level01,visit1,labels0,07,DELHI
+Level01.sav,Level01,visit1,labels0,08,RAJASTHAN
+Level01.sav,Level01,visit1,labels0,09,UTTAR PRADESH
+Level01.sav,Level01,visit1,labels0,10,BIHAR
+Level01.sav,Level01,visit1,labels0,11,SIKKIM
+Level01.sav,Level01,visit1,labels0,12,ARUNACHAL PRADESH
+Level01.sav,Level01,visit1,labels0,13,NAGALAND
+Level01.sav,Level01,visit1,labels0,14,MANIPUR
+Level01.sav,Level01,visit1,labels0,15,MIZORAM
+Level01.sav,Level01,visit1,labels0,16,TRIPURA
+Level01.sav,Level01,visit1,labels0,17,MEGHALAYA
+Level01.sav,Level01,visit1,labels0,18,ASSAM
+Level01.sav,Level01,visit1,labels0,19,WEST BENGAL
+Level01.sav,Level01,visit1,labels0,20,JHARKHAND
+Level01.sav,Level01,visit1,labels0,21,ODISHA
+Level01.sav,Level01,visit1,labels0,22,CHHATTISGARH
+Level01.sav,Level01,visit1,labels0,23,MADHYA PRADESH
+Level01.sav,Level01,visit1,labels0,24,GUJARAT
+Level01.sav,Level01,visit1,labels0,25,DAMAN & DIU
+Level01.sav,Level01,visit1,labels0,26,D & N HAVELI
+Level01.sav,Level01,visit1,labels0,27,MAHARASHTRA
+Level01.sav,Level01,visit1,labels0,28,ANDHRA PRADESH
+Level01.sav,Level01,visit1,labels0,29,KARNATAKA
+Level01.sav,Level01,visit1,labels0,30,GOA
+Level01.sav,Level01,visit1,labels0,31,LAKSHADWEEP
+Level01.sav,Level01,visit1,labels0,32,KERALA
+Level01.sav,Level01,visit1,labels0,33,TAMIL NADU
+Level01.sav,Level01,visit1,labels0,34,PUDUCHERRY
+Level01.sav,Level01,visit1,labels0,35,A & N ISLANDS
+Level01.sav,Level01,visit1,labels0,36,TELANGANA
+Level01.sav,Level01,visit1,labels1,1,informant : co-operative and capable
+Level01.sav,Level01,visit1,labels1,2,co-operative but not capable
+Level01.sav,Level01,visit1,labels1,3,busy
+Level01.sav,Level01,visit1,labels1,4,reluctant
+Level01.sav,Level01,visit1,labels1,9,others
+Level01.sav,Level01,visit1,labels2,1,original
+Level01.sav,Level01,visit1,labels2,2,substitute
+Level01.sav,Level01,visit1,labels2,3,casualty
+Level01.sav,Level01,visit1,labels3,1,informant busy
+Level01.sav,Level01,visit1,labels3,2,members away from home
+Level01.sav,Level01,visit1,labels3,3,informant non-cooperative
+Level01.sav,Level01,visit1,labels3,9,others
+Level02.sav,Level02,visit1,labels0,01,JAMMU & KASHMIR
+Level02.sav,Level02,visit1,labels0,02,HIMACHAL PRADESH
+Level02.sav,Level02,visit1,labels0,03,PUNJAB
+Level02.sav,Level02,visit1,labels0,04,CHANDIGARH
+Level02.sav,Level02,visit1,labels0,05,UTTARAKHAND
+Level02.sav,Level02,visit1,labels0,06,HARYANA
+Level02.sav,Level02,visit1,labels0,07,DELHI
+Level02.sav,Level02,visit1,labels0,08,RAJASTHAN
+Level02.sav,Level02,visit1,labels0,09,UTTAR PRADESH
+Level02.sav,Level02,visit1,labels0,10,BIHAR
+Level02.sav,Level02,visit1,labels0,11,SIKKIM
+Level02.sav,Level02,visit1,labels0,12,ARUNACHAL PRADESH
+Level02.sav,Level02,visit1,labels0,13,NAGALAND
+Level02.sav,Level02,visit1,labels0,14,MANIPUR
+Level02.sav,Level02,visit1,labels0,15,MIZORAM
+Level02.sav,Level02,visit1,labels0,16,TRIPURA
+Level02.sav,Level02,visit1,labels0,17,MEGHALAYA
+Level02.sav,Level02,visit1,labels0,18,ASSAM
+Level02.sav,Level02,visit1,labels0,19,WEST BENGAL
+Level02.sav,Level02,visit1,labels0,20,JHARKHAND
+Level02.sav,Level02,visit1,labels0,21,ODISHA
+Level02.sav,Level02,visit1,labels0,22,CHHATTISGARH
+Level02.sav,Level02,visit1,labels0,23,MADHYA PRADESH
+Level02.sav,Level02,visit1,labels0,24,GUJARAT
+Level02.sav,Level02,visit1,labels0,25,DAMAN & DIU
+Level02.sav,Level02,visit1,labels0,26,D & N HAVELI
+Level02.sav,Level02,visit1,labels0,27,MAHARASHTRA
+Level02.sav,Level02,visit1,labels0,28,ANDHRA PRADESH
+Level02.sav,Level02,visit1,labels0,29,KARNATAKA
+Level02.sav,Level02,visit1,labels0,30,GOA
+Level02.sav,Level02,visit1,labels0,31,LAKSHADWEEP
+Level02.sav,Level02,visit1,labels0,32,KERALA
+Level02.sav,Level02,visit1,labels0,33,TAMIL NADU
+Level02.sav,Level02,visit1,labels0,34,PUDUCHERRY
+Level02.sav,Level02,visit1,labels0,35,A & N ISLANDS
+Level02.sav,Level02,visit1,labels0,36,TELANGANA
+Level02.sav,Level02,visit1,labels1,1,self
+Level02.sav,Level02,visit1,labels1,2,spouse of head
+Level02.sav,Level02,visit1,labels1,3,married child
+Level02.sav,Level02,visit1,labels1,4,spouse of married child
+Level02.sav,Level02,visit1,labels1,5,unmarried child
+Level02.sav,Level02,visit1,labels1,6,grand child
+Level02.sav,Level02,visit1,labels1,7,father/mother/father-in-law/mother-in-law
+Level02.sav,Level02,visit1,labels1,8,brother/sister/brother-in-law/sister-in-law/other relatives
+Level02.sav,Level02,visit1,labels1,9,servant/employees/other non-relatives
+Level02.sav,Level02,visit1,labels2,1,male
+Level02.sav,Level02,visit1,labels2,2,female
+Level02.sav,Level02,visit1,labels2,3,transgender
+Level02.sav,Level02,visit1,labels3,01,not literate
+Level02.sav,Level02,visit1,labels3,02,literate: below primary
+Level02.sav,Level02,visit1,labels3,03,primary
+Level02.sav,Level02,visit1,labels3,04,upper primary/middle
+Level02.sav,Level02,visit1,labels3,05,secondary
+Level02.sav,Level02,visit1,labels3,06,higher secondary
+Level02.sav,Level02,visit1,labels3,07,diploma/certificate course(upto secondary)
+Level02.sav,Level02,visit1,labels3,08,diploma/certificate course(higher secondary)
+Level02.sav,Level02,visit1,labels3,10,diploma/certificate course(graduation & above)
+Level02.sav,Level02,visit1,labels3,11,graduate
+Level02.sav,Level02,visit1,labels3,12,post graduate and above
+Level02.sav,Level02,visit1,labels4,1,yes with banking services taken from bank branch
+Level02.sav,Level02,visit1,labels4,2,yes with banking services taken from bank mitra
+Level02.sav,Level02,visit1,labels4,3,yes with banking services taken from bank branch & bank mitr
+Level02.sav,Level02,visit1,labels4,4,no account
+Level03.sav,Level03,visit1,labels0,01,JAMMU & KASHMIR
+Level03.sav,Level03,visit1,labels0,02,HIMACHAL PRADESH
+Level03.sav,Level03,visit1,labels0,03,PUNJAB
+Level03.sav,Level03,visit1,labels0,04,CHANDIGARH
+Level03.sav,Level03,visit1,labels0,05,UTTARAKHAND
+Level03.sav,Level03,visit1,labels0,06,HARYANA
+Level03.sav,Level03,visit1,labels0,07,DELHI
+Level03.sav,Level03,visit1,labels0,08,RAJASTHAN
+Level03.sav,Level03,visit1,labels0,09,UTTAR PRADESH
+Level03.sav,Level03,visit1,labels0,10,BIHAR
+Level03.sav,Level03,visit1,labels0,11,SIKKIM
+Level03.sav,Level03,visit1,labels0,12,ARUNACHAL PRADESH
+Level03.sav,Level03,visit1,labels0,13,NAGALAND
+Level03.sav,Level03,visit1,labels0,14,MANIPUR
+Level03.sav,Level03,visit1,labels0,15,MIZORAM
+Level03.sav,Level03,visit1,labels0,16,TRIPURA
+Level03.sav,Level03,visit1,labels0,17,MEGHALAYA
+Level03.sav,Level03,visit1,labels0,18,ASSAM
+Level03.sav,Level03,visit1,labels0,19,WEST BENGAL
+Level03.sav,Level03,visit1,labels0,20,JHARKHAND
+Level03.sav,Level03,visit1,labels0,21,ODISHA
+Level03.sav,Level03,visit1,labels0,22,CHHATTISGARH
+Level03.sav,Level03,visit1,labels0,23,MADHYA PRADESH
+Level03.sav,Level03,visit1,labels0,24,GUJARAT
+Level03.sav,Level03,visit1,labels0,25,DAMAN & DIU
+Level03.sav,Level03,visit1,labels0,26,D & N HAVELI
+Level03.sav,Level03,visit1,labels0,27,MAHARASHTRA
+Level03.sav,Level03,visit1,labels0,28,ANDHRA PRADESH
+Level03.sav,Level03,visit1,labels0,29,KARNATAKA
+Level03.sav,Level03,visit1,labels0,30,GOA
+Level03.sav,Level03,visit1,labels0,31,LAKSHADWEEP
+Level03.sav,Level03,visit1,labels0,32,KERALA
+Level03.sav,Level03,visit1,labels0,33,TAMIL NADU
+Level03.sav,Level03,visit1,labels0,34,PUDUCHERRY
+Level03.sav,Level03,visit1,labels0,35,A & N ISLANDS
+Level03.sav,Level03,visit1,labels0,36,TELANGANA
+Level03.sav,Level03,visit1,labels1,1.0,Hinduism
+Level03.sav,Level03,visit1,labels1,2.0,Islam
+Level03.sav,Level03,visit1,labels1,3.0,Christianity
+Level03.sav,Level03,visit1,labels1,4.0,Sikhism
+Level03.sav,Level03,visit1,labels1,5.0,Jainism
+Level03.sav,Level03,visit1,labels1,6.0,Buddhism
+Level03.sav,Level03,visit1,labels1,7.0,Zoroastrianism
+Level03.sav,Level03,visit1,labels1,9.0,other
+Level04.sav,Level04,visit1,labels0,01,JAMMU & KASHMIR
+Level04.sav,Level04,visit1,labels0,02,HIMACHAL PRADESH
+Level04.sav,Level04,visit1,labels0,03,PUNJAB
+Level04.sav,Level04,visit1,labels0,04,CHANDIGARH
+Level04.sav,Level04,visit1,labels0,05,UTTARAKHAND
+Level04.sav,Level04,visit1,labels0,06,HARYANA
+Level04.sav,Level04,visit1,labels0,07,DELHI
+Level04.sav,Level04,visit1,labels0,08,RAJASTHAN
+Level04.sav,Level04,visit1,labels0,09,UTTAR PRADESH
+Level04.sav,Level04,visit1,labels0,10,BIHAR
+Level04.sav,Level04,visit1,labels0,11,SIKKIM
+Level04.sav,Level04,visit1,labels0,12,ARUNACHAL PRADESH
+Level04.sav,Level04,visit1,labels0,13,NAGALAND
+Level04.sav,Level04,visit1,labels0,14,MANIPUR
+Level04.sav,Level04,visit1,labels0,15,MIZORAM
+Level04.sav,Level04,visit1,labels0,16,TRIPURA
+Level04.sav,Level04,visit1,labels0,17,MEGHALAYA
+Level04.sav,Level04,visit1,labels0,18,ASSAM
+Level04.sav,Level04,visit1,labels0,19,WEST BENGAL
+Level04.sav,Level04,visit1,labels0,20,JHARKHAND
+Level04.sav,Level04,visit1,labels0,21,ODISHA
+Level04.sav,Level04,visit1,labels0,22,CHHATTISGARH
+Level04.sav,Level04,visit1,labels0,23,MADHYA PRADESH
+Level04.sav,Level04,visit1,labels0,24,GUJARAT
+Level04.sav,Level04,visit1,labels0,25,DAMAN & DIU
+Level04.sav,Level04,visit1,labels0,26,D & N HAVELI
+Level04.sav,Level04,visit1,labels0,27,MAHARASHTRA
+Level04.sav,Level04,visit1,labels0,28,ANDHRA PRADESH
+Level04.sav,Level04,visit1,labels0,29,KARNATAKA
+Level04.sav,Level04,visit1,labels0,30,GOA
+Level04.sav,Level04,visit1,labels0,31,LAKSHADWEEP
+Level04.sav,Level04,visit1,labels0,32,KERALA
+Level04.sav,Level04,visit1,labels0,33,TAMIL NADU
+Level04.sav,Level04,visit1,labels0,34,PUDUCHERRY
+Level04.sav,Level04,visit1,labels0,35,A & N ISLANDS
+Level04.sav,Level04,visit1,labels0,36,TELANGANA
+Level05.sav,Level05,visit1,labels0,01,JAMMU & KASHMIR
+Level05.sav,Level05,visit1,labels0,02,HIMACHAL PRADESH
+Level05.sav,Level05,visit1,labels0,03,PUNJAB
+Level05.sav,Level05,visit1,labels0,04,CHANDIGARH
+Level05.sav,Level05,visit1,labels0,05,UTTARAKHAND
+Level05.sav,Level05,visit1,labels0,06,HARYANA
+Level05.sav,Level05,visit1,labels0,07,DELHI
+Level05.sav,Level05,visit1,labels0,08,RAJASTHAN
+Level05.sav,Level05,visit1,labels0,09,UTTAR PRADESH
+Level05.sav,Level05,visit1,labels0,10,BIHAR
+Level05.sav,Level05,visit1,labels0,11,SIKKIM
+Level05.sav,Level05,visit1,labels0,12,ARUNACHAL PRADESH
+Level05.sav,Level05,visit1,labels0,13,NAGALAND
+Level05.sav,Level05,visit1,labels0,14,MANIPUR
+Level05.sav,Level05,visit1,labels0,15,MIZORAM
+Level05.sav,Level05,visit1,labels0,16,TRIPURA
+Level05.sav,Level05,visit1,labels0,17,MEGHALAYA
+Level05.sav,Level05,visit1,labels0,18,ASSAM
+Level05.sav,Level05,visit1,labels0,19,WEST BENGAL
+Level05.sav,Level05,visit1,labels0,20,JHARKHAND
+Level05.sav,Level05,visit1,labels0,21,ODISHA
+Level05.sav,Level05,visit1,labels0,22,CHHATTISGARH
+Level05.sav,Level05,visit1,labels0,23,MADHYA PRADESH
+Level05.sav,Level05,visit1,labels0,24,GUJARAT
+Level05.sav,Level05,visit1,labels0,25,DAMAN & DIU
+Level05.sav,Level05,visit1,labels0,26,D & N HAVELI
+Level05.sav,Level05,visit1,labels0,27,MAHARASHTRA
+Level05.sav,Level05,visit1,labels0,28,ANDHRA PRADESH
+Level05.sav,Level05,visit1,labels0,29,KARNATAKA
+Level05.sav,Level05,visit1,labels0,30,GOA
+Level05.sav,Level05,visit1,labels0,31,LAKSHADWEEP
+Level05.sav,Level05,visit1,labels0,32,KERALA
+Level05.sav,Level05,visit1,labels0,33,TAMIL NADU
+Level05.sav,Level05,visit1,labels0,34,PUDUCHERRY
+Level05.sav,Level05,visit1,labels0,35,A & N ISLANDS
+Level05.sav,Level05,visit1,labels0,36,TELANGANA
+Level05.sav,Level05,visit1,labels1,01,crop area irrigated/unirrigated
+Level05.sav,Level05,visit1,labels1,02,other area for agricultural/farm business
+Level05.sav,Level05,visit1,labels1,03,for non-farm business
+Level05.sav,Level05,visit1,labels1,09,other areas
+Level05.sav,Level05,visit1,labels1,10,residential area including homestead
+Level06.sav,Level06,visit1,labels0,01,JAMMU & KASHMIR
+Level06.sav,Level06,visit1,labels0,02,HIMACHAL PRADESH
+Level06.sav,Level06,visit1,labels0,03,PUNJAB
+Level06.sav,Level06,visit1,labels0,04,CHANDIGARH
+Level06.sav,Level06,visit1,labels0,05,UTTARAKHAND
+Level06.sav,Level06,visit1,labels0,06,HARYANA
+Level06.sav,Level06,visit1,labels0,07,DELHI
+Level06.sav,Level06,visit1,labels0,08,RAJASTHAN
+Level06.sav,Level06,visit1,labels0,09,UTTAR PRADESH
+Level06.sav,Level06,visit1,labels0,10,BIHAR
+Level06.sav,Level06,visit1,labels0,11,SIKKIM
+Level06.sav,Level06,visit1,labels0,12,ARUNACHAL PRADESH
+Level06.sav,Level06,visit1,labels0,13,NAGALAND
+Level06.sav,Level06,visit1,labels0,14,MANIPUR
+Level06.sav,Level06,visit1,labels0,15,MIZORAM
+Level06.sav,Level06,visit1,labels0,16,TRIPURA
+Level06.sav,Level06,visit1,labels0,17,MEGHALAYA
+Level06.sav,Level06,visit1,labels0,18,ASSAM
+Level06.sav,Level06,visit1,labels0,19,WEST BENGAL
+Level06.sav,Level06,visit1,labels0,20,JHARKHAND
+Level06.sav,Level06,visit1,labels0,21,ODISHA
+Level06.sav,Level06,visit1,labels0,22,CHHATTISGARH
+Level06.sav,Level06,visit1,labels0,23,MADHYA PRADESH
+Level06.sav,Level06,visit1,labels0,24,GUJARAT
+Level06.sav,Level06,visit1,labels0,25,DAMAN & DIU
+Level06.sav,Level06,visit1,labels0,26,D & N HAVELI
+Level06.sav,Level06,visit1,labels0,27,MAHARASHTRA
+Level06.sav,Level06,visit1,labels0,28,ANDHRA PRADESH
+Level06.sav,Level06,visit1,labels0,29,KARNATAKA
+Level06.sav,Level06,visit1,labels0,30,GOA
+Level06.sav,Level06,visit1,labels0,31,LAKSHADWEEP
+Level06.sav,Level06,visit1,labels0,32,KERALA
+Level06.sav,Level06,visit1,labels0,33,TAMIL NADU
+Level06.sav,Level06,visit1,labels0,34,PUDUCHERRY
+Level06.sav,Level06,visit1,labels0,35,A & N ISLANDS
+Level06.sav,Level06,visit1,labels0,36,TELANGANA
+Level07.sav,Level07,visit1,labels0,01,JAMMU & KASHMIR
+Level07.sav,Level07,visit1,labels0,02,HIMACHAL PRADESH
+Level07.sav,Level07,visit1,labels0,03,PUNJAB
+Level07.sav,Level07,visit1,labels0,04,CHANDIGARH
+Level07.sav,Level07,visit1,labels0,05,UTTARAKHAND
+Level07.sav,Level07,visit1,labels0,06,HARYANA
+Level07.sav,Level07,visit1,labels0,07,DELHI
+Level07.sav,Level07,visit1,labels0,08,RAJASTHAN
+Level07.sav,Level07,visit1,labels0,09,UTTAR PRADESH
+Level07.sav,Level07,visit1,labels0,10,BIHAR
+Level07.sav,Level07,visit1,labels0,11,SIKKIM
+Level07.sav,Level07,visit1,labels0,12,ARUNACHAL PRADESH
+Level07.sav,Level07,visit1,labels0,13,NAGALAND
+Level07.sav,Level07,visit1,labels0,14,MANIPUR
+Level07.sav,Level07,visit1,labels0,15,MIZORAM
+Level07.sav,Level07,visit1,labels0,16,TRIPURA
+Level07.sav,Level07,visit1,labels0,17,MEGHALAYA
+Level07.sav,Level07,visit1,labels0,18,ASSAM
+Level07.sav,Level07,visit1,labels0,19,WEST BENGAL
+Level07.sav,Level07,visit1,labels0,20,JHARKHAND
+Level07.sav,Level07,visit1,labels0,21,ODISHA
+Level07.sav,Level07,visit1,labels0,22,CHHATTISGARH
+Level07.sav,Level07,visit1,labels0,23,MADHYA PRADESH
+Level07.sav,Level07,visit1,labels0,24,GUJARAT
+Level07.sav,Level07,visit1,labels0,25,DAMAN & DIU
+Level07.sav,Level07,visit1,labels0,26,D & N HAVELI
+Level07.sav,Level07,visit1,labels0,27,MAHARASHTRA
+Level07.sav,Level07,visit1,labels0,28,ANDHRA PRADESH
+Level07.sav,Level07,visit1,labels0,29,KARNATAKA
+Level07.sav,Level07,visit1,labels0,30,GOA
+Level07.sav,Level07,visit1,labels0,31,LAKSHADWEEP
+Level07.sav,Level07,visit1,labels0,32,KERALA
+Level07.sav,Level07,visit1,labels0,33,TAMIL NADU
+Level07.sav,Level07,visit1,labels0,34,PUDUCHERRY
+Level07.sav,Level07,visit1,labels0,35,A & N ISLANDS
+Level07.sav,Level07,visit1,labels0,36,TELANGANA
+Level08.sav,Level08,visit1,labels0,01,JAMMU & KASHMIR
+Level08.sav,Level08,visit1,labels0,02,HIMACHAL PRADESH
+Level08.sav,Level08,visit1,labels0,03,PUNJAB
+Level08.sav,Level08,visit1,labels0,04,CHANDIGARH
+Level08.sav,Level08,visit1,labels0,05,UTTARAKHAND
+Level08.sav,Level08,visit1,labels0,06,HARYANA
+Level08.sav,Level08,visit1,labels0,07,DELHI
+Level08.sav,Level08,visit1,labels0,08,RAJASTHAN
+Level08.sav,Level08,visit1,labels0,09,UTTAR PRADESH
+Level08.sav,Level08,visit1,labels0,10,BIHAR
+Level08.sav,Level08,visit1,labels0,11,SIKKIM
+Level08.sav,Level08,visit1,labels0,12,ARUNACHAL PRADESH
+Level08.sav,Level08,visit1,labels0,13,NAGALAND
+Level08.sav,Level08,visit1,labels0,14,MANIPUR
+Level08.sav,Level08,visit1,labels0,15,MIZORAM
+Level08.sav,Level08,visit1,labels0,16,TRIPURA
+Level08.sav,Level08,visit1,labels0,17,MEGHALAYA
+Level08.sav,Level08,visit1,labels0,18,ASSAM
+Level08.sav,Level08,visit1,labels0,19,WEST BENGAL
+Level08.sav,Level08,visit1,labels0,20,JHARKHAND
+Level08.sav,Level08,visit1,labels0,21,ODISHA
+Level08.sav,Level08,visit1,labels0,22,CHHATTISGARH
+Level08.sav,Level08,visit1,labels0,23,MADHYA PRADESH
+Level08.sav,Level08,visit1,labels0,24,GUJARAT
+Level08.sav,Level08,visit1,labels0,25,DAMAN & DIU
+Level08.sav,Level08,visit1,labels0,26,D & N HAVELI
+Level08.sav,Level08,visit1,labels0,27,MAHARASHTRA
+Level08.sav,Level08,visit1,labels0,28,ANDHRA PRADESH
+Level08.sav,Level08,visit1,labels0,29,KARNATAKA
+Level08.sav,Level08,visit1,labels0,30,GOA
+Level08.sav,Level08,visit1,labels0,31,LAKSHADWEEP
+Level08.sav,Level08,visit1,labels0,32,KERALA
+Level08.sav,Level08,visit1,labels0,33,TAMIL NADU
+Level08.sav,Level08,visit1,labels0,34,PUDUCHERRY
+Level08.sav,Level08,visit1,labels0,35,A & N ISLANDS
+Level08.sav,Level08,visit1,labels0,36,TELANGANA
+Level09.sav,Level09,visit1,labels0,01,JAMMU & KASHMIR
+Level09.sav,Level09,visit1,labels0,02,HIMACHAL PRADESH
+Level09.sav,Level09,visit1,labels0,03,PUNJAB
+Level09.sav,Level09,visit1,labels0,04,CHANDIGARH
+Level09.sav,Level09,visit1,labels0,05,UTTARAKHAND
+Level09.sav,Level09,visit1,labels0,06,HARYANA
+Level09.sav,Level09,visit1,labels0,07,DELHI
+Level09.sav,Level09,visit1,labels0,08,RAJASTHAN
+Level09.sav,Level09,visit1,labels0,09,UTTAR PRADESH
+Level09.sav,Level09,visit1,labels0,10,BIHAR
+Level09.sav,Level09,visit1,labels0,11,SIKKIM
+Level09.sav,Level09,visit1,labels0,12,ARUNACHAL PRADESH
+Level09.sav,Level09,visit1,labels0,13,NAGALAND
+Level09.sav,Level09,visit1,labels0,14,MANIPUR
+Level09.sav,Level09,visit1,labels0,15,MIZORAM
+Level09.sav,Level09,visit1,labels0,16,TRIPURA
+Level09.sav,Level09,visit1,labels0,17,MEGHALAYA
+Level09.sav,Level09,visit1,labels0,18,ASSAM
+Level09.sav,Level09,visit1,labels0,19,WEST BENGAL
+Level09.sav,Level09,visit1,labels0,20,JHARKHAND
+Level09.sav,Level09,visit1,labels0,21,ODISHA
+Level09.sav,Level09,visit1,labels0,22,CHHATTISGARH
+Level09.sav,Level09,visit1,labels0,23,MADHYA PRADESH
+Level09.sav,Level09,visit1,labels0,24,GUJARAT
+Level09.sav,Level09,visit1,labels0,25,DAMAN & DIU
+Level09.sav,Level09,visit1,labels0,26,D & N HAVELI
+Level09.sav,Level09,visit1,labels0,27,MAHARASHTRA
+Level09.sav,Level09,visit1,labels0,28,ANDHRA PRADESH
+Level09.sav,Level09,visit1,labels0,29,KARNATAKA
+Level09.sav,Level09,visit1,labels0,30,GOA
+Level09.sav,Level09,visit1,labels0,31,LAKSHADWEEP
+Level09.sav,Level09,visit1,labels0,32,KERALA
+Level09.sav,Level09,visit1,labels0,33,TAMIL NADU
+Level09.sav,Level09,visit1,labels0,34,PUDUCHERRY
+Level09.sav,Level09,visit1,labels0,35,A & N ISLANDS
+Level09.sav,Level09,visit1,labels0,36,TELANGANA
+Level09.sav,Level09,visit1,labels1,1,main use of transport equipment : for farm business
+Level09.sav,Level09,visit1,labels1,2,for non-farm business
+Level09.sav,Level09,visit1,labels1,3,for household use
+Level10.sav,Level10,visit1,labels0,01,JAMMU & KASHMIR
+Level10.sav,Level10,visit1,labels0,02,HIMACHAL PRADESH
+Level10.sav,Level10,visit1,labels0,03,PUNJAB
+Level10.sav,Level10,visit1,labels0,04,CHANDIGARH
+Level10.sav,Level10,visit1,labels0,05,UTTARAKHAND
+Level10.sav,Level10,visit1,labels0,06,HARYANA
+Level10.sav,Level10,visit1,labels0,07,DELHI
+Level10.sav,Level10,visit1,labels0,08,RAJASTHAN
+Level10.sav,Level10,visit1,labels0,09,UTTAR PRADESH
+Level10.sav,Level10,visit1,labels0,10,BIHAR
+Level10.sav,Level10,visit1,labels0,11,SIKKIM
+Level10.sav,Level10,visit1,labels0,12,ARUNACHAL PRADESH
+Level10.sav,Level10,visit1,labels0,13,NAGALAND
+Level10.sav,Level10,visit1,labels0,14,MANIPUR
+Level10.sav,Level10,visit1,labels0,15,MIZORAM
+Level10.sav,Level10,visit1,labels0,16,TRIPURA
+Level10.sav,Level10,visit1,labels0,17,MEGHALAYA
+Level10.sav,Level10,visit1,labels0,18,ASSAM
+Level10.sav,Level10,visit1,labels0,19,WEST BENGAL
+Level10.sav,Level10,visit1,labels0,20,JHARKHAND
+Level10.sav,Level10,visit1,labels0,21,ODISHA
+Level10.sav,Level10,visit1,labels0,22,CHHATTISGARH
+Level10.sav,Level10,visit1,labels0,23,MADHYA PRADESH
+Level10.sav,Level10,visit1,labels0,24,GUJARAT
+Level10.sav,Level10,visit1,labels0,25,DAMAN & DIU
+Level10.sav,Level10,visit1,labels0,26,D & N HAVELI
+Level10.sav,Level10,visit1,labels0,27,MAHARASHTRA
+Level10.sav,Level10,visit1,labels0,28,ANDHRA PRADESH
+Level10.sav,Level10,visit1,labels0,29,KARNATAKA
+Level10.sav,Level10,visit1,labels0,30,GOA
+Level10.sav,Level10,visit1,labels0,31,LAKSHADWEEP
+Level10.sav,Level10,visit1,labels0,32,KERALA
+Level10.sav,Level10,visit1,labels0,33,TAMIL NADU
+Level10.sav,Level10,visit1,labels0,34,PUDUCHERRY
+Level10.sav,Level10,visit1,labels0,35,A & N ISLANDS
+Level10.sav,Level10,visit1,labels0,36,TELANGANA
+Level11.sav,Level11,visit1,labels0,01,JAMMU & KASHMIR
+Level11.sav,Level11,visit1,labels0,02,HIMACHAL PRADESH
+Level11.sav,Level11,visit1,labels0,03,PUNJAB
+Level11.sav,Level11,visit1,labels0,04,CHANDIGARH
+Level11.sav,Level11,visit1,labels0,05,UTTARAKHAND
+Level11.sav,Level11,visit1,labels0,06,HARYANA
+Level11.sav,Level11,visit1,labels0,07,DELHI
+Level11.sav,Level11,visit1,labels0,08,RAJASTHAN
+Level11.sav,Level11,visit1,labels0,09,UTTAR PRADESH
+Level11.sav,Level11,visit1,labels0,10,BIHAR
+Level11.sav,Level11,visit1,labels0,11,SIKKIM
+Level11.sav,Level11,visit1,labels0,12,ARUNACHAL PRADESH
+Level11.sav,Level11,visit1,labels0,13,NAGALAND
+Level11.sav,Level11,visit1,labels0,14,MANIPUR
+Level11.sav,Level11,visit1,labels0,15,MIZORAM
+Level11.sav,Level11,visit1,labels0,16,TRIPURA
+Level11.sav,Level11,visit1,labels0,17,MEGHALAYA
+Level11.sav,Level11,visit1,labels0,18,ASSAM
+Level11.sav,Level11,visit1,labels0,19,WEST BENGAL
+Level11.sav,Level11,visit1,labels0,20,JHARKHAND
+Level11.sav,Level11,visit1,labels0,21,ODISHA
+Level11.sav,Level11,visit1,labels0,22,CHHATTISGARH
+Level11.sav,Level11,visit1,labels0,23,MADHYA PRADESH
+Level11.sav,Level11,visit1,labels0,24,GUJARAT
+Level11.sav,Level11,visit1,labels0,25,DAMAN & DIU
+Level11.sav,Level11,visit1,labels0,26,D & N HAVELI
+Level11.sav,Level11,visit1,labels0,27,MAHARASHTRA
+Level11.sav,Level11,visit1,labels0,28,ANDHRA PRADESH
+Level11.sav,Level11,visit1,labels0,29,KARNATAKA
+Level11.sav,Level11,visit1,labels0,30,GOA
+Level11.sav,Level11,visit1,labels0,31,LAKSHADWEEP
+Level11.sav,Level11,visit1,labels0,32,KERALA
+Level11.sav,Level11,visit1,labels0,33,TAMIL NADU
+Level11.sav,Level11,visit1,labels0,34,PUDUCHERRY
+Level11.sav,Level11,visit1,labels0,35,A & N ISLANDS
+Level11.sav,Level11,visit1,labels0,36,TELANGANA
+Level12.sav,Level12,visit1,labels0,01,JAMMU & KASHMIR
+Level12.sav,Level12,visit1,labels0,02,HIMACHAL PRADESH
+Level12.sav,Level12,visit1,labels0,03,PUNJAB
+Level12.sav,Level12,visit1,labels0,04,CHANDIGARH
+Level12.sav,Level12,visit1,labels0,05,UTTARAKHAND
+Level12.sav,Level12,visit1,labels0,06,HARYANA
+Level12.sav,Level12,visit1,labels0,07,DELHI
+Level12.sav,Level12,visit1,labels0,08,RAJASTHAN
+Level12.sav,Level12,visit1,labels0,09,UTTAR PRADESH
+Level12.sav,Level12,visit1,labels0,10,BIHAR
+Level12.sav,Level12,visit1,labels0,11,SIKKIM
+Level12.sav,Level12,visit1,labels0,12,ARUNACHAL PRADESH
+Level12.sav,Level12,visit1,labels0,13,NAGALAND
+Level12.sav,Level12,visit1,labels0,14,MANIPUR
+Level12.sav,Level12,visit1,labels0,15,MIZORAM
+Level12.sav,Level12,visit1,labels0,16,TRIPURA
+Level12.sav,Level12,visit1,labels0,17,MEGHALAYA
+Level12.sav,Level12,visit1,labels0,18,ASSAM
+Level12.sav,Level12,visit1,labels0,19,WEST BENGAL
+Level12.sav,Level12,visit1,labels0,20,JHARKHAND
+Level12.sav,Level12,visit1,labels0,21,ODISHA
+Level12.sav,Level12,visit1,labels0,22,CHHATTISGARH
+Level12.sav,Level12,visit1,labels0,23,MADHYA PRADESH
+Level12.sav,Level12,visit1,labels0,24,GUJARAT
+Level12.sav,Level12,visit1,labels0,25,DAMAN & DIU
+Level12.sav,Level12,visit1,labels0,26,D & N HAVELI
+Level12.sav,Level12,visit1,labels0,27,MAHARASHTRA
+Level12.sav,Level12,visit1,labels0,28,ANDHRA PRADESH
+Level12.sav,Level12,visit1,labels0,29,KARNATAKA
+Level12.sav,Level12,visit1,labels0,30,GOA
+Level12.sav,Level12,visit1,labels0,31,LAKSHADWEEP
+Level12.sav,Level12,visit1,labels0,32,KERALA
+Level12.sav,Level12,visit1,labels0,33,TAMIL NADU
+Level12.sav,Level12,visit1,labels0,34,PUDUCHERRY
+Level12.sav,Level12,visit1,labels0,35,A & N ISLANDS
+Level12.sav,Level12,visit1,labels0,36,TELANGANA
+Level14.sav,Level14,visit1,labels0,01,JAMMU & KASHMIR
+Level14.sav,Level14,visit1,labels0,02,HIMACHAL PRADESH
+Level14.sav,Level14,visit1,labels0,03,PUNJAB
+Level14.sav,Level14,visit1,labels0,04,CHANDIGARH
+Level14.sav,Level14,visit1,labels0,05,UTTARAKHAND
+Level14.sav,Level14,visit1,labels0,06,HARYANA
+Level14.sav,Level14,visit1,labels0,07,DELHI
+Level14.sav,Level14,visit1,labels0,08,RAJASTHAN
+Level14.sav,Level14,visit1,labels0,09,UTTAR PRADESH
+Level14.sav,Level14,visit1,labels0,10,BIHAR
+Level14.sav,Level14,visit1,labels0,11,SIKKIM
+Level14.sav,Level14,visit1,labels0,12,ARUNACHAL PRADESH
+Level14.sav,Level14,visit1,labels0,13,NAGALAND
+Level14.sav,Level14,visit1,labels0,14,MANIPUR
+Level14.sav,Level14,visit1,labels0,15,MIZORAM
+Level14.sav,Level14,visit1,labels0,16,TRIPURA
+Level14.sav,Level14,visit1,labels0,17,MEGHALAYA
+Level14.sav,Level14,visit1,labels0,18,ASSAM
+Level14.sav,Level14,visit1,labels0,19,WEST BENGAL
+Level14.sav,Level14,visit1,labels0,20,JHARKHAND
+Level14.sav,Level14,visit1,labels0,21,ODISHA
+Level14.sav,Level14,visit1,labels0,22,CHHATTISGARH
+Level14.sav,Level14,visit1,labels0,23,MADHYA PRADESH
+Level14.sav,Level14,visit1,labels0,24,GUJARAT
+Level14.sav,Level14,visit1,labels0,25,DAMAN & DIU
+Level14.sav,Level14,visit1,labels0,26,D & N HAVELI
+Level14.sav,Level14,visit1,labels0,27,MAHARASHTRA
+Level14.sav,Level14,visit1,labels0,28,ANDHRA PRADESH
+Level14.sav,Level14,visit1,labels0,29,KARNATAKA
+Level14.sav,Level14,visit1,labels0,30,GOA
+Level14.sav,Level14,visit1,labels0,31,LAKSHADWEEP
+Level14.sav,Level14,visit1,labels0,32,KERALA
+Level14.sav,Level14,visit1,labels0,33,TAMIL NADU
+Level14.sav,Level14,visit1,labels0,34,PUDUCHERRY
+Level14.sav,Level14,visit1,labels0,35,A & N ISLANDS
+Level14.sav,Level14,visit1,labels0,36,TELANGANA
+Level14.sav,Level14,visit1,labels1,01,scheduled commercial bank
+Level14.sav,Level14,visit1,labels1,02,regional rural bank
+Level14.sav,Level14,visit1,labels1,03,co-operative society
+Level14.sav,Level14,visit1,labels1,04,co-operative bank
+Level14.sav,Level14,visit1,labels1,05,insurance companies
+Level14.sav,Level14,visit1,labels1,06,provident fund
+Level14.sav,Level14,visit1,labels1,07,employer
+Level14.sav,Level14,visit1,labels1,08,financial corporation/institution
+Level14.sav,Level14,visit1,labels1,10,NBFC's including micro-financing institution(MFIs)
+Level14.sav,Level14,visit1,labels1,11,bank linked SHG/JLG
+Level14.sav,Level14,visit1,labels1,12,non-bank linked SHG/JLG
+Level14.sav,Level14,visit1,labels1,13,other institutional agencies
+Level14.sav,Level14,visit1,labels1,14,landlord
+Level14.sav,Level14,visit1,labels1,15,agricultural moneylender
+Level14.sav,Level14,visit1,labels1,16,professional moneylender
+Level14.sav,Level14,visit1,labels1,17,input supplier
+Level14.sav,Level14,visit1,labels1,18,relatives and friends
+Level14.sav,Level14,visit1,labels1,19,chit fund
+Level14.sav,Level14,visit1,labels1,20,market commission agent/traders
+Level14.sav,Level14,visit1,labels2,1,Mudra
+Level14.sav,Level14,visit1,labels2,2,Stand-Up India scheme
+Level14.sav,Level14,visit1,labels2,3,NRLM/NULM(National Rural/Urban Livelihood Mission)
+Level14.sav,Level14,visit1,labels2,4,other central govt schemes
+Level14.sav,Level14,visit1,labels2,5,exclusive state scheme
+Level14.sav,Level14,visit1,labels2,6,exclusive bank scheme
+Level14.sav,Level14,visit1,labels2,7,kisan credit card
+Level14.sav,Level14,visit1,labels2,8,crop loan/ other agricultural loan
+Level14.sav,Level14,visit1,labels2,9,not covered under any scheme
+Level14.sav,Level14,visit1,labels3,1,short-term (less than 1 year)
+Level14.sav,Level14,visit1,labels3,2,medium term (1 to 3 year)
+Level14.sav,Level14,visit1,labels3,3,long-term (3 year or more)
+Level14.sav,Level14,visit1,labels4,1,interest free
+Level14.sav,Level14,visit1,labels4,2,simple
+Level14.sav,Level14,visit1,labels4,3,compound
+Level16.sav,Level16,visit1,labels0,01,JAMMU & KASHMIR
+Level16.sav,Level16,visit1,labels0,02,HIMACHAL PRADESH
+Level16.sav,Level16,visit1,labels0,03,PUNJAB
+Level16.sav,Level16,visit1,labels0,04,CHANDIGARH
+Level16.sav,Level16,visit1,labels0,05,UTTARAKHAND
+Level16.sav,Level16,visit1,labels0,06,HARYANA
+Level16.sav,Level16,visit1,labels0,07,DELHI
+Level16.sav,Level16,visit1,labels0,08,RAJASTHAN
+Level16.sav,Level16,visit1,labels0,09,UTTAR PRADESH
+Level16.sav,Level16,visit1,labels0,10,BIHAR
+Level16.sav,Level16,visit1,labels0,11,SIKKIM
+Level16.sav,Level16,visit1,labels0,12,ARUNACHAL PRADESH
+Level16.sav,Level16,visit1,labels0,13,NAGALAND
+Level16.sav,Level16,visit1,labels0,14,MANIPUR
+Level16.sav,Level16,visit1,labels0,15,MIZORAM
+Level16.sav,Level16,visit1,labels0,16,TRIPURA
+Level16.sav,Level16,visit1,labels0,17,MEGHALAYA
+Level16.sav,Level16,visit1,labels0,18,ASSAM
+Level16.sav,Level16,visit1,labels0,19,WEST BENGAL
+Level16.sav,Level16,visit1,labels0,20,JHARKHAND
+Level16.sav,Level16,visit1,labels0,21,ODISHA
+Level16.sav,Level16,visit1,labels0,22,CHHATTISGARH
+Level16.sav,Level16,visit1,labels0,23,MADHYA PRADESH
+Level16.sav,Level16,visit1,labels0,24,GUJARAT
+Level16.sav,Level16,visit1,labels0,25,DAMAN & DIU
+Level16.sav,Level16,visit1,labels0,26,D & N HAVELI
+Level16.sav,Level16,visit1,labels0,27,MAHARASHTRA
+Level16.sav,Level16,visit1,labels0,28,ANDHRA PRADESH
+Level16.sav,Level16,visit1,labels0,29,KARNATAKA
+Level16.sav,Level16,visit1,labels0,30,GOA
+Level16.sav,Level16,visit1,labels0,31,LAKSHADWEEP
+Level16.sav,Level16,visit1,labels0,32,KERALA
+Level16.sav,Level16,visit1,labels0,33,TAMIL NADU
+Level16.sav,Level16,visit1,labels0,34,PUDUCHERRY
+Level16.sav,Level16,visit1,labels0,35,A & N ISLANDS
+Level16.sav,Level16,visit1,labels0,36,TELANGANA
+Level17.sav,Level17,visit1,labels0,01,JAMMU & KASHMIR
+Level17.sav,Level17,visit1,labels0,02,HIMACHAL PRADESH
+Level17.sav,Level17,visit1,labels0,03,PUNJAB
+Level17.sav,Level17,visit1,labels0,04,CHANDIGARH
+Level17.sav,Level17,visit1,labels0,05,UTTARAKHAND
+Level17.sav,Level17,visit1,labels0,06,HARYANA
+Level17.sav,Level17,visit1,labels0,07,DELHI
+Level17.sav,Level17,visit1,labels0,08,RAJASTHAN
+Level17.sav,Level17,visit1,labels0,09,UTTAR PRADESH
+Level17.sav,Level17,visit1,labels0,10,BIHAR
+Level17.sav,Level17,visit1,labels0,11,SIKKIM
+Level17.sav,Level17,visit1,labels0,12,ARUNACHAL PRADESH
+Level17.sav,Level17,visit1,labels0,13,NAGALAND
+Level17.sav,Level17,visit1,labels0,14,MANIPUR
+Level17.sav,Level17,visit1,labels0,15,MIZORAM
+Level17.sav,Level17,visit1,labels0,16,TRIPURA
+Level17.sav,Level17,visit1,labels0,17,MEGHALAYA
+Level17.sav,Level17,visit1,labels0,18,ASSAM
+Level17.sav,Level17,visit1,labels0,19,WEST BENGAL
+Level17.sav,Level17,visit1,labels0,20,JHARKHAND
+Level17.sav,Level17,visit1,labels0,21,ODISHA
+Level17.sav,Level17,visit1,labels0,22,CHHATTISGARH
+Level17.sav,Level17,visit1,labels0,23,MADHYA PRADESH
+Level17.sav,Level17,visit1,labels0,24,GUJARAT
+Level17.sav,Level17,visit1,labels0,25,DAMAN & DIU
+Level17.sav,Level17,visit1,labels0,26,D & N HAVELI
+Level17.sav,Level17,visit1,labels0,27,MAHARASHTRA
+Level17.sav,Level17,visit1,labels0,28,ANDHRA PRADESH
+Level17.sav,Level17,visit1,labels0,29,KARNATAKA
+Level17.sav,Level17,visit1,labels0,30,GOA
+Level17.sav,Level17,visit1,labels0,31,LAKSHADWEEP
+Level17.sav,Level17,visit1,labels0,32,KERALA
+Level17.sav,Level17,visit1,labels0,33,TAMIL NADU
+Level17.sav,Level17,visit1,labels0,34,PUDUCHERRY
+Level17.sav,Level17,visit1,labels0,35,A & N ISLANDS
+Level17.sav,Level17,visit1,labels0,36,TELANGANA

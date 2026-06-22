@@ -1,0 +1,11 @@
+original_name,standard_name
+HHID,household_id
+SchID,schedule_id
+FSU_Slno,fsu_serial_no
+Round,round_number
+Schedule,schedule_code
+Sample,sample_type
+Sector,sector_code
+NSS_Region,nss_region
+State,state_code
+State_District,state_district_code

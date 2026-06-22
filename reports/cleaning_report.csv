@@ -1,0 +1,16 @@
+visit,dataset,rows_before,rows_after,duplicates_removed,columns_before,columns_after,empty_columns_removed
+visit1,Level01,116461,116461,0,36,36,0
+visit1,Level02,495573,495573,0,37,37,0
+visit1,Level03,116461,116461,0,36,36,0
+visit1,Level04,116461,116461,0,26,26,0
+visit1,Level05,216960,216960,0,27,27,0
+visit1,Level06,67765,67765,0,27,27,0
+visit1,Level07,236873,236873,0,24,24,0
+visit1,Level08,162217,162217,0,24,24,0
+visit1,Level09,186968,186968,0,25,25,0
+visit1,Level10,131885,131885,0,24,24,0
+visit1,Level11,63223,63223,0,23,23,0
+visit1,Level12,504309,504309,0,26,26,0
+visit1,Level14,178971,178971,0,36,36,0
+visit1,Level16,51680,51680,0,28,28,0
+visit1,Level17,51680,51680,0,28,28,0

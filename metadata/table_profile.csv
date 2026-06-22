@@ -1,0 +1,16 @@
+visit,dataset,rows,unique_households,rows_per_household,grain
+visit1,Level01,116461,116461,1.0,household
+visit1,Level02,495573,116461,4.26,repeated
+visit1,Level03,116461,116461,1.0,household
+visit1,Level04,116461,116461,1.0,household
+visit1,Level05,216960,71400,3.04,repeated
+visit1,Level06,67765,31206,2.17,repeated
+visit1,Level07,236873,97572,2.43,repeated
+visit1,Level08,162217,42133,3.85,repeated
+visit1,Level09,186968,79589,2.35,repeated
+visit1,Level10,131885,52695,2.5,repeated
+visit1,Level11,63223,17933,3.53,repeated
+visit1,Level12,504309,115943,4.35,repeated
+visit1,Level14,178971,72938,2.45,repeated
+visit1,Level16,51680,21123,2.45,repeated
+visit1,Level17,51680,21123,2.45,repeated
