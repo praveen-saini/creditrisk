@@ -1,0 +1,31 @@
+NUMERIC_KEYWORDS = [
+    "amount",
+    "value",
+    "loan",
+    "debt",
+    "asset",
+    "interest",
+    "income",
+    "expenditure",
+    "repayment",
+    "outstanding",
+    "borrowed",
+    "written off",
+]
+
+CATEGORICAL_KEYWORDS = [
+    "state",
+    "district",
+    "purpose",
+    "scheme",
+    "agency",
+    "sector",
+    "religion",
+    "social",
+    "gender",
+    "occupation",
+    "tenure",
+    "secured",
+    "interest type",
+    "credit",
+]
