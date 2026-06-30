@@ -1,0 +1,35 @@
+{% extends "dashboard/base.html" %}
+
+{% block content %}
+
+<h2>
+    Dataset Repository · {{ count }} Datasets
+</h2>
+
+{% for file in files %}
+
+<div style="
+border:1px solid #ddd;
+border-radius:12px;
+padding:20px;
+margin-bottom:20px;
+max-width:700px;
+">
+
+    <h2>{{ file.title }}</h2>
+
+    <p>
+        {{ file.preview }}
+    </p>
+
+    <hr>
+
+    <a href="/data/{{ file.name }}/">
+        Explore Dataset →
+    </a>
+
+</div>
+
+{% endfor %}
+
+{% endblock %}

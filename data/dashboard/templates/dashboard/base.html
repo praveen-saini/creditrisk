@@ -1,0 +1,89 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CreditRisk</title>
+
+    <style>
+
+        body{
+            margin:0;
+            font-family:Arial, sans-serif;
+        }
+
+        .navbar{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+
+            padding:15px 40px;
+
+            border-bottom:1px solid #ddd;
+        }
+
+        .logo-section{
+            display:flex;
+            align-items:center;
+            gap:10px;
+        }
+
+        .logo-section img{
+            width:40px;
+            height:40px;
+            border-radius:50%;
+        }
+
+        .nav-links{
+            display:flex;
+            gap:25px;
+        }
+
+        .nav-links a{
+            text-decoration:none;
+            color:black;
+            font-weight:500;
+        }
+
+        .page-content{
+            padding:40px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="navbar">
+
+        <div class="logo-section">
+
+            <img
+                src="{% static 'images/logo.jpg' %}"
+                alt="CreditRisk Logo"
+            >
+
+            <h2>CreditRisk</h2>
+
+        </div>
+
+        <div class="nav-links">
+
+            <a href="/dashboard/">Home</a>
+            <a href="/blog/">Stories</a>
+            <a href="/data/">Data Library</a>
+            <a href="/interest-predictor/">Interest Predictor</a>
+            <a href="/logout/">Logout</a>
+
+        </div>
+
+    </div>
+
+    <div class="page-content">
+        {% block content %}
+        {% endblock %}
+    </div>
+
+</body>
+</html>
